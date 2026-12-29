@@ -5,14 +5,14 @@ const keep={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,
 const fmt=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
 const links=l=>l.map(([n,u])=>`<a class="lk" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('');
 const views=['home','books','read','book1','learn','about'];
-let L,B,page=1;
+let L,B,page=0;
 
 all('.please').forEach(e=>e.append($('#please').content.cloneNode(true)));
 
 const loadLinks=fetch('data/links.json').then(r=>r.json()).then(d=>{
   L=d;
   $('#shelf').innerHTML=d.houses.map(h=>h.n===1?
-    `<div class="house one"><a href="#book-1-page-1"><img src="img/book-1-cover.jpg" alt="Book 1 cover"></a><div><h2>Book 1: Rio and the Strong House</h2><p>${esc(h.a)}</p><p class="go"><a class="btn" href="#book-1-page-1">Read it free</a><a class="btn line" href="#book1">Learn more</a></p></div></div>`:
+    `<div class="house one"><a href="#book-1"><img src="img/book-1-cover.webp" alt="Book 1 cover"></a><div><h2>Book 1: Rio and the Strong House</h2><p>${esc(h.a)}</p><p class="go"><a class="btn" href="#book-1">Read it free</a><a class="btn line" href="#book1">Learn more</a></p></div></div>`:
     `<div class="house"><h2>${h.n}. ${esc(h.h)}</h2><p>${esc(h.a)}</p><p class="st">Story in the works</p></div>`).join('');
   $('#links1').innerHTML=d.book1.map(g=>`<div class="grp"><h2>${esc(g.g)}</h2><div class="items">${g.items.map(i=>
     `<div><h3>${esc(i.in)}</h3><p class="who">${esc(i.who)}</p><p>${esc(i.d)}</p>${links(i.l)}</div>`).join('')}</div></div>`).join('')+
@@ -37,26 +37,45 @@ $('#q').addEventListener('input',e=>find(e.target.value));
 $('[data-live]').addEventListener('submit',e=>e.preventDefault());
 $('[data-find]').addEventListener('submit',e=>{e.preventDefault();$('#q').value=$('#q-home').value;find($('#q').value);location.hash='learn'});
 
-const loadBook=()=>B?Promise.resolve():fetch('data/book-1.json').then(r=>r.json()).then(d=>{
-  B=d.pages;
-  $('#jump').innerHTML=B.map((p,i)=>p.c?`<option value="${i+1}">${esc(p.c)}</option>`:'').join('');
-});
-const show=n=>{
-  page=Math.min(Math.max(1,n),B.length);
-  const p=B[page-1], im=$('#pic');
-  im.src=`img/${p.p}.jpg`; im.alt=p.a;
-  $('#words').innerHTML=(p.c?`<h1>${esc(p.c)}</h1>`:'')+p.b.map(([k,t])=>k==='try'?`<p class="try"><b>Try it.</b> ${fmt(t)}</p>`:k==='nb'?`<p class="nb">${fmt(t)}</p>`:`<p${k==='end'?' class="end"':''}>${fmt(t)}</p>`).join('')+
-    (page===B.length?'<p class="fin"><a class="btn" href="#book1">Learn more, for grown-ups</a><a class="btn" href="#book-1-page-1">Read it again</a></p>':'');
-  $('#words').scrollTop=0; $('.spread').scrollTop=0;
-  let c=page; while(!B[c-1].c)c--; $('#jump').value=c;
-  $('#num').textContent=`${page} of ${B.length}`; $('.track i').style.width=page/B.length*100+'%';
-  $('#prev').disabled=page===1; $('#next').disabled=page===B.length;
-  keep.set('book-1-page',page);
-  if(B[page])new Image().src=`img/${B[page].p}.jpg`;
+const COVER={p:'book-1-cover',a:'Cover of Rio and the Strong House: Rio and Vagus swing on a rope past a house rigged like a ship'};
+const src=p=>`img/${p.p}.webp`, at=n=>n?B[n-1]:COVER, ready=new Map();
+// paintings are fetched and decoded ahead of time, so a page turn has nothing to wait for
+const fetchPic=n=>{
+  if(n<0||n>B.length)return;
+  const u=src(at(n)); if(ready.has(u))return ready.get(u);
+  const im=new Image(); im.src=u; const d=im.decode().catch(()=>{ready.delete(u)}); d.im=im; ready.set(u,d);
+  if(ready.size>14)ready.delete(ready.keys().next().value);
+  return d;
 };
-const turn=d=>{const n=page+d; if(n>=1&&n<=B.length){page=n;location.hash=`book-1-page-${n}`}};
+let asked;
+const loadBook=()=>asked||(asked=fetch('data/book-1.json').then(r=>r.json()).then(d=>{
+  B=d.pages;
+  $('#jump').innerHTML='<option value="0">Cover</option>'+B.map((p,i)=>p.c?`<option value="${i+1}">${esc(p.c)}</option>`:'').join('');
+}).catch(e=>{asked=null;throw e}));
+const titlePage=()=>{
+  const k=+keep.get('book-1-page');
+  return `<p class="series">The Island in the Sea, Book 1</p><h1>Rio and the Strong House</h1><p class="by">By <span class="stu">(student)</span> Dr. Jazz</p><p class="fin"><a class="btn" href="#book-1-page-1">Start reading</a>${k>1&&k<=B.length?`<a class="btn" href="#book-1-page-${k}">Keep going from page ${k}</a>`:''}</p>`;
+};
+const show=async n=>{
+  page=Math.min(Math.max(0,n),B.length);
+  const here=page, p=at(page), im=$('#pic'), w=$('#words');
+  if(im.getAttribute('src')!==src(p)){
+    const d=fetchPic(page); let slow=setTimeout(()=>im.classList.add('wait'),60);
+    d.then(()=>{clearTimeout(slow); if(page!==here)return; im.src=src(p); im.alt=p.a; im.classList.remove('wait')});
+  }
+  $('#read').classList.toggle('at0',!page); w.classList.toggle('title',!page); w.classList.toggle('t',!page);
+  w.innerHTML=!page?titlePage():(p.c?`<h1>${esc(p.c)}</h1>`:'')+p.b.map(([k,t])=>k==='try'?`<p class="try"><b>Try it.</b> ${fmt(t)}</p>`:k==='nb'?`<p class="nb">${fmt(t)}</p>`:`<p${k==='end'?' class="end"':''}>${fmt(t)}</p>`).join('')+
+    (page===B.length?'<p class="fin"><a class="btn" href="#book1">Learn more, for grown-ups</a><a class="btn" href="#book-1">Read it again</a></p>':'');
+  w.scrollTop=0; $('.spread').scrollTop=0;
+  let c=page; while(c&&!B[c-1].c)c--; $('#jump').value=c;
+  $('#num').textContent=page?`${page} of ${B.length}`:'Cover'; $('.track i').style.width=page/B.length*100+'%';
+  $('#prev').disabled=!page; $('#next').disabled=page===B.length;
+  if(page)keep.set('book-1-page',page);
+  await fetchPic(page); for(const k of[1,2,-1,3])if(page===here)await fetchPic(here+k);
+};
+const turn=d=>{const n=page+d; if(B&&n>=0&&n<=B.length){history.replaceState(null,'',n?`#book-1-page-${n}`:'#book-1');show(n)}};
 $('#next').addEventListener('click',()=>turn(1)); $('#prev').addEventListener('click',()=>turn(-1));
-$('#jump').addEventListener('change',e=>location.hash=`book-1-page-${e.target.value}`);
+$('#jump').addEventListener('change',e=>location.hash=+e.target.value?`book-1-page-${e.target.value}`:'book-1');
 addEventListener('keydown',e=>{if($('#read').hidden||e.target.matches('select,input')||!B)return; if(e.key==='ArrowRight')turn(1); if(e.key==='ArrowLeft')turn(-1)});
 const sizes=[20,24,28,17]; let fs=+keep.get('fs')||20;
 const size=()=>$('#words').style.setProperty('--fs',fs+'px'); size();
@@ -65,13 +84,14 @@ const lamp=on=>{$('#read').classList.toggle('dim',on);$('#lamp').setAttribute('a
 lamp(!!keep.get('dim')); $('#lamp').addEventListener('click',()=>lamp(!$('#read').classList.contains('dim')));
 
 const route=()=>{
-  const h=location.hash.slice(1), m=h.match(/^book-1-page-(\d+)$/), v=m?'read':views.includes(h)&&h!=='read'?h:'home';
+  const h=location.hash.slice(1), m=h.match(/^book-1(?:-page-(\d+))?$/), v=m?'read':views.includes(h)&&h!=='read'?h:'home';
   const was=views.find(x=>!document.getElementById(x).hidden);
   views.forEach(x=>document.getElementById(x).hidden=x!==v);
   document.documentElement.classList.toggle('reading',v==='read');
   all('header nav a').forEach(a=>a.hash.slice(1)===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  if(m)loadBook().then(()=>show(+m[1])).catch(()=>{$('#words').textContent='The book didn’t load. Please try again.'});
+  if(m)loadBook().then(()=>show(+(m[1]||0))).catch(()=>{$('#words').textContent='The book didn’t load. Please try again.'});
   if(was!==v||v!=='read')scrollTo(0,0);
 };
 addEventListener('hashchange',route); route();
+addEventListener('load',()=>setTimeout(()=>loadBook().then(()=>fetchPic(0)).catch(()=>{}),800));
 }
