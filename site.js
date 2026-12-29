@@ -12,11 +12,11 @@ all('.please').forEach(e=>e.append($('#please').content.cloneNode(true)));
 const loadLinks=fetch('data/links.json').then(r=>r.json()).then(d=>{
   L=d;
   $('#shelf').innerHTML=d.houses.map(h=>h.n===1?
-    `<div class="house one"><a href="#book-1"><img src="img/book-1-cover.webp" alt="Book 1 cover"></a><div><h2>Book 1: Rio and the Strong House</h2><p>${esc(h.a)}</p><p class="go"><a class="btn" href="#book-1">Read it free</a><a class="btn line" href="#book1">Learn more</a></p></div></div>`:
+    `<div class="house one"><a href="#book-1"><img src="img/book-1-cover.webp" alt="Book 1 cover"></a><div><h2>Book 1: Rio and the Strong House</h2><p>${esc(h.a)}</p><p class="go"><a class="btn" href="#book-1">Read it free</a><a class="btn line" href="#book1">Hay: learn more</a></p></div></div>`:
     `<div class="house"><h2>${h.n}. ${esc(h.h)}</h2><p>${esc(h.a)}</p><p class="st">Story in the works</p></div>`).join('');
   $('#links1').innerHTML=d.book1.map(g=>`<div class="grp"><h2>${esc(g.g)}</h2><div class="items">${g.items.map(i=>
     `<div><h3>${esc(i.in)}</h3><p class="who">${esc(i.who)}</p><p>${esc(i.d)}</p>${links(i.l)}</div>`).join('')}</div></div>`).join('')+
-    `<p class="note">Links last checked ${esc(d.checked)}. These groups didn’t make this book.</p>`;
+    `<p class="note">Links last checked ${esc(d.checked)}. These groups and authors didn’t make this book.</p>`;
   $('#trials').innerHTML=d.trials.map(([n,q,c])=>
     `<a class="tr" target="_blank" rel="noopener" href="https://clinicaltrials.gov/search?cond=${encodeURIComponent(q)}&locn=United%20States&aggFilters=status:rec,ages:child"><b>${esc(n)}</b><span>See open studies</span></a>`).join('');
   $('#tnote').textContent=`On ${d.checked}, the list showed these many studies looking for people of any age in the United States: `+d.trials.map(([n,,c])=>`${n}, ${c}`).join('; ')+'. Some only watch and measure, and don’t test a treatment.';
@@ -74,7 +74,7 @@ const show=async(n,way)=>{
   $('#read').classList.toggle('at0',!page); w.classList.toggle('title',!page); w.classList.toggle('t',!page);
   w.classList.remove('go-next','go-back');
   w.innerHTML=!page?titlePage():(p.c?`<h1>${esc(p.c)}</h1>`:'')+p.b.map(([k,t])=>k==='try'?`<p class="try"><b>Try it.</b> ${fmt(t)}</p>`:k==='nb'?`<p class="nb">${fmt(t)}</p>`:`<p${k==='end'?' class="end"':''}>${fmt(t)}</p>`).join('')+
-    (page===B.length?'<p class="fin"><a class="btn" href="#book1">Learn more, for grown-ups</a><a class="btn" href="#book-1">Read it again</a></p>':'');
+    (page===B.length?'<p class="fin"><a class="btn" href="#book1">Get some hay</a><a class="btn" href="#book-1">Read it again</a></p>':'');
   if(way)w.classList.add(way>0?'go-next':'go-back');
   w.scrollTop=0; $('.spread').scrollTop=0;
   let c=page; while(c&&!B[c-1].c)c--; $('#jump').value=c;
