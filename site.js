@@ -56,42 +56,77 @@ const titlePage=()=>{
   const k=+keep.get('book-1-page');
   return `<p class="series">The Island in the Sea, Book 1</p><h1>Rio and the Strong House</h1><p class="by">By <span class="stu">(student)</span> Dr. Jazz</p><p class="fin"><a class="btn" href="#book-1-page-1">Start reading</a>${k>1&&k<=B.length?`<a class="btn" href="#book-1-page-${k}">Keep going from page ${k}</a>`:''}</p>`;
 };
-const show=async n=>{
+const calm=matchMedia('(prefers-reduced-motion:reduce)');
+const show=async(n,way)=>{
   page=Math.min(Math.max(0,n),B.length);
   const here=page, p=at(page), im=$('#pic'), w=$('#words');
   if(im.getAttribute('src')!==src(p)){
     const d=fetchPic(page); let slow=setTimeout(()=>im.classList.add('wait'),60);
-    d.then(()=>{clearTimeout(slow); if(page!==here)return; im.src=src(p); im.alt=p.a; im.classList.remove('wait')});
+    d.then(()=>{clearTimeout(slow); if(page!==here)return;
+      all('.ghost').forEach(g=>g.remove());
+      if(way&&!calm.matches&&im.getAttribute('src')&&!im.classList.contains('wait')){
+        const g=im.cloneNode(); g.removeAttribute('id'); g.alt=''; g.className='ghost';
+        const s=getComputedStyle(im); Object.assign(g.style,{left:im.offsetLeft+'px',top:im.offsetTop+'px',width:im.offsetWidth+'px',height:im.offsetHeight+'px',objectFit:s.objectFit,objectPosition:s.objectPosition});
+        g.addEventListener('animationend',()=>g.remove()); im.after(g);
+      }
+      im.src=src(p); im.alt=p.a; im.classList.remove('wait')});
   }
   $('#read').classList.toggle('at0',!page); w.classList.toggle('title',!page); w.classList.toggle('t',!page);
+  w.classList.remove('go-next','go-back');
   w.innerHTML=!page?titlePage():(p.c?`<h1>${esc(p.c)}</h1>`:'')+p.b.map(([k,t])=>k==='try'?`<p class="try"><b>Try it.</b> ${fmt(t)}</p>`:k==='nb'?`<p class="nb">${fmt(t)}</p>`:`<p${k==='end'?' class="end"':''}>${fmt(t)}</p>`).join('')+
     (page===B.length?'<p class="fin"><a class="btn" href="#book1">Learn more, for grown-ups</a><a class="btn" href="#book-1">Read it again</a></p>':'');
+  if(way)w.classList.add(way>0?'go-next':'go-back');
   w.scrollTop=0; $('.spread').scrollTop=0;
   let c=page; while(c&&!B[c-1].c)c--; $('#jump').value=c;
-  $('#num').textContent=page?`${page} of ${B.length}`:'Cover'; $('.track i').style.width=page/B.length*100+'%';
+  $('#num').textContent=page?`${page} of ${B.length}`:'Cover'; $('.track i').style.transform=`scaleX(${page/B.length})`;
   $('#prev').disabled=!page; $('#next').disabled=page===B.length;
   if(page)keep.set('book-1-page',page);
   await fetchPic(page); for(const k of[1,2,-1,3])if(page===here)await fetchPic(here+k);
 };
-const turn=d=>{const n=page+d; if(B&&n>=0&&n<=B.length){history.replaceState(null,'',n?`#book-1-page-${n}`:'#book-1');show(n)}};
+const turn=d=>{const n=page+d; if(B&&n>=0&&n<=B.length){history.replaceState(null,'',n?`#book-1-page-${n}`:'#book-1');show(n,d)}};
 $('#next').addEventListener('click',()=>turn(1)); $('#prev').addEventListener('click',()=>turn(-1));
 $('#jump').addEventListener('change',e=>location.hash=+e.target.value?`book-1-page-${e.target.value}`:'book-1');
 addEventListener('keydown',e=>{if($('#read').hidden||e.target.matches('select,input')||!B)return; if(e.key==='ArrowRight')turn(1); if(e.key==='ArrowLeft')turn(-1)});
+// on a phone, swipe sideways to turn the page
+let tx=0,ty=0,one=false;
+$('.spread').addEventListener('touchstart',e=>{one=e.touches.length===1;tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+$('.spread').addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;if(one&&Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy)&&!String(getSelection()))turn(dx<0?1:-1)},{passive:true});
 const sizes=[20,24,28,17]; let fs=+keep.get('fs')||20;
 const size=()=>$('#words').style.setProperty('--fs',fs+'px'); size();
 $('#aa').addEventListener('click',()=>{fs=sizes[(sizes.indexOf(fs)+1)%4];keep.set('fs',fs);size()});
 const lamp=on=>{$('#read').classList.toggle('dim',on);$('#lamp').setAttribute('aria-pressed',on);$('#lamp').textContent=on?'Lights on':'Lights off';keep.set('dim',on?1:'')};
 lamp(!!keep.get('dim')); $('#lamp').addEventListener('click',()=>lamp(!$('#read').classList.contains('dim')));
 
+const root=document.documentElement;
+const parse=()=>{const h=location.hash.slice(1), m=h.match(/^book-1(?:-page-(\d+))?$/); return{m,v:m?'read':views.includes(h)&&h!=='read'?h:'home'}};
 const route=()=>{
-  const h=location.hash.slice(1), m=h.match(/^book-1(?:-page-(\d+))?$/), v=m?'read':views.includes(h)&&h!=='read'?h:'home';
+  const {m,v}=parse();
   const was=views.find(x=>!document.getElementById(x).hidden);
   views.forEach(x=>document.getElementById(x).hidden=x!==v);
-  document.documentElement.classList.toggle('reading',v==='read');
+  root.classList.toggle('reading',v==='read');
   all('header nav a').forEach(a=>a.hash.slice(1)===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  if(m)loadBook().then(()=>show(+(m[1]||0))).catch(()=>{$('#words').textContent='The book didn’t load. Please try again.'});
+  let done;
+  if(m){const n=+(m[1]||0); done=loadBook().then(()=>{show(n,was==='read'&&n!==page?n-page:0);return fetchPic(n)}).catch(()=>{$('#words').textContent='The book didn’t load. Please try again.'})}
   if(was!==v||v!=='read')scrollTo(0,0);
+  return done;
 };
-addEventListener('hashchange',route); route();
+// moving between parts of the site fades, and a book's cover grows from the shelf into the reader
+const coverIn=v=>v==='read'?(page?null:$('#pic')):[...document.querySelectorAll(`#${v} img[src*="book-1-cover"]`)][0];
+const onScreen=e=>{if(!e)return false;const r=e.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight&&r.width>0};
+const go=()=>{
+  const was=views.find(x=>!document.getElementById(x).hidden), {m,v}=parse();
+  root.classList.remove('fresh');
+  if(!document.startViewTransition||calm.matches||document.hidden||was===v)return route();
+  const from=coverIn(was), pair=onScreen(from)&&(v==='read'&&!m[1]||was==='read'); let to;
+  if(pair)from.style.viewTransitionName='cover';
+  const t=document.startViewTransition(async()=>{
+    if(from)from.style.viewTransitionName='';
+    await Promise.race([route(),new Promise(r=>setTimeout(r,700))]);
+    if(pair){to=coverIn(v); if(onScreen(to))to.style.viewTransitionName='cover'}
+  });
+  t.finished.catch(()=>{}).then(()=>{if(to)to.style.viewTransitionName=''}); t.ready.catch(()=>{});
+};
+root.classList.add('fresh');
+addEventListener('hashchange',go); route();
 addEventListener('load',()=>setTimeout(()=>loadBook().then(()=>fetchPic(0)).catch(()=>{}),800));
 }
