@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Squiggle 'Splorin' with (student) Dr. Jazz</title>
+<meta name="description" content="Free bedtime stories about brains, and the kids who have them. Read every book free, then find families, groups and guides for the conditions in the story.">
+<link rel="canonical" href="https://squigglesplorin.com/"><link rel="icon" href="/favicon.png" type="image/png"><link rel="apple-touch-icon" href="/favicon.png">
+<meta property="og:type" content="website"><meta property="og:url" content="https://squigglesplorin.com/"><meta property="og:title" content="Squiggle 'Splorin' with (student) Dr. Jazz">
+<meta property="og:description" content="Free bedtime stories about brains, and the kids who have them. Read every book free, then find families, groups and guides for the conditions in the story."><meta property="og:image" content="https://squigglesplorin.com/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="site.css">
+</head><body>
+<header>
+  <a href="#home" class="logo" aria-label="Squiggle 'Splorin' home"><img src="img/squiggle-splorin-logo-student-dark.svg" alt="Squiggle 'Splorin' with (student) Dr. Jazz" width="92" height="100"></a>
+  <nav aria-label="Main"><a href="#books">Books</a><a href="#learn">Learn more</a><a href="#about">About</a></nav>
+</header>
+
+<main id="home" class="view">
+  <section class="hero">
+    <div>
+      <img src="img/squiggle-splorin-logo-student-dark.svg" alt="Squiggle 'Splorin' with (student) Dr. Jazz">
+      <h1>Free bedtime stories about brains, and the kids who have them</h1>
+      <p>Read every book here for free. Then find people who can help, for the conditions and the equipment in the story.</p>
+      <p class="go"><a class="btn" href="#book-1-page-1">Read Book 1</a><a class="btn two" href="#book1">For grown-ups</a></p>
+    </div>
+  </section>
+  <section class="cream band" id="home-books">
+    <div class="feature">
+      <a href="#book-1-page-1"><img class="cover" src="img/book-1-cover.jpg" alt="Cover of Rio and the Strong House: Rio and Vagus swing on a rope past a house rigged like a ship" width="874" height="1176"></a>
+      <div>
+        <h2>Rio and the Strong House</h2>
+        <p class="big">Rio wants to know what her little brother Kofi is thinking. So one night she sails to an island shaped like a brain, and meets Dustin, who gets up off the floor in the strongest way she has ever seen.</p>
+        <p>Book 1 of The Island in the Sea. With muscular dystrophy, cerebral palsy, wheelchairs, wheelchair soccer and a very good turtle pool.</p>
+        <p class="go"><a class="btn" href="#book-1-page-1">Read it free</a><a class="btn line" href="#book1">Learn more about what’s in it</a></p>
+        <p class="note">Hardcovers are coming for families who want one to hold. The books on this site stay free.</p>
+      </div>
+    </div>
+  </section>
+  <section class="pink band">
+    <div class="wrap split">
+      <div><h2>Looking for a condition?</h2><p class="big">Every house on the island is home to a different part of the brain and body. Type a word and find the families, groups and guides that go with it.</p></div>
+      <form class="find" data-find><label for="q-home">Condition or word</label><div><input id="q-home" type="search" placeholder="Try epilepsy, or tics" autocomplete="off"><button class="btn">Find</button></div></form>
+    </div>
+  </section>
+</main>
+
+<main id="books" class="view cream" hidden>
+  <div class="band wrap"><h1>The Island in the Sea</h1><p class="big">Thirty-one houses, one book each. Every book will be free to read here.</p><div id="shelf"></div></div>
+</main>
+
+<main id="read" class="view" hidden>
+  <div class="bar"><a href="#books">Close</a><label class="sr" for="jump">Go to chapter</label><select id="jump"></select><button id="aa" aria-label="Change text size">Aa</button><button id="lamp" aria-pressed="false">Lights off</button></div>
+  <div class="spread"><figure><img id="pic" alt=""></figure><article id="words" tabindex="-1"></article></div>
+  <div class="turn"><button id="prev">Back</button><div class="track"><i></i></div><span id="num"></span><button id="next">Next</button></div>
+</main>
+
+<main id="book1" class="view cream" hidden>
+  <section class="band top"><div class="wrap split">
+    <div><p class="crumb"><a href="#books">Books</a> / Book 1</p><h1>Learn more: Rio and the Strong House</h1><p class="big">Everybody in the book is made up, but the conditions, the wheelchairs and the soccer are real. So are the people who can help.</p><p class="go"><a class="btn" href="#book-1-page-1">Read the book</a></p></div>
+    <img src="img/leon.jpg" alt="Leon spinning his power wheelchair while his friends laugh in a hammock" loading="lazy">
+  </div></section>
+  <section class="band read-first"><div class="wrap please"></div></section>
+  <section class="band"><div class="wrap" id="links1"></div></section>
+  <section class="pink band"><div class="wrap">
+    <h2>Clinical trials</h2>
+    <p class="big">A clinical trial is a study that helps doctors learn whether something works and is safe. These buttons search ClinicalTrials.gov, the U.S. government’s list, for studies that are open to children now.</p>
+    <div id="trials"></div>
+    <p class="note" id="tnote"></p>
+    <h3>Questions to bring to your care team</h3>
+    <ul><li>Could my child join this study, and is now a good time?</li><li>What would we have to do, and how often would we travel?</li><li>What are the risks, and what happens if we want to stop?</li><li>Could joining this one keep us out of another study or treatment later?</li></ul>
+  </div></section>
+  <section class="band"><div class="wrap"><h2>What’s new</h2><dl class="news"><dt>December 29, 2026</dt><dd>First list of links put together. Clinical trial searches added.</dd></dl></div></section>
+</main>
+
+<main id="learn" class="view cream" hidden>
+  <div class="band wrap"><h1>Find a condition</h1><p class="big">Search by condition, or by a word like “MRI” or “school”.</p>
+  <form class="find" data-live><label for="q">Condition or word</label><div><input id="q" type="search" autocomplete="off"></div></form>
+  <p id="count" role="status" class="note"></p><div id="found"></div></div>
+  <section class="band read-first"><div class="wrap please"></div></section>
+</main>
+
+<main id="about" class="view cream" hidden>
+  <section class="band"><div class="wrap split"><div><h1>About Squiggle ’Splorin’</h1>
+    <p class="big">These books are for kids who go to the neurologist, and for the brothers, sisters, friends and grown-ups who love them. The hope is that a child hears a story and thinks, “They have that at my doctor!”</p>
+    <h2>Free means free</h2><p>Every book can be read here from start to finish, with no sign-up and no payment. Printed copies will be for families who want one.</p>
+    <h2>How the books are made</h2><p>The stories are written by Jazz Munitz, with co-editing from Claude, and help from Gemini and Canva to create the images. Everybody in the books is made up.</p>
+    <p class="artist"><b>Are you a real human artist?</b> If you want to help with this project, please email me! <a href="mailto:hello@squigglesplorin.com">hello@squigglesplorin.com</a></p></div>
+    <img src="img/nest.jpg" alt="Rio and her friends talking in the crow’s nest under the stars" loading="lazy"></div></section>
+  <section class="pink band"><div class="wrap split">
+    <div><h2>About <span class="stu">(student)</span> Dr. Jazz</h2>
+    <p class="big">Hi, I’m Jazz! I’m a fourth-year medical student, and I’m going into child neurology. That means I’m not quite a doctor yet, which is why somebody keeps scribbling “student” on everything.</p>
+    <p>I also make movies, and I love telling stories. A good movie and a good doctor’s visit have something in common: somebody has to slow down, look closely and really want to know what it’s like to be the other person.</p>
+    <p>Brains are the best story I know. They’re squiggly and surprising, and no two are the same. I started The Island in the Sea so that kids who see a neurologist could find themselves in an adventure, and so that the people who love them could come along.</p></div>
+    <div class="snaps"><img src="img/jazz-clinic.jpg" width="900" height="1200" alt="Jazz in round glasses, a jacket and a paisley tie, with a green stethoscope"><img src="img/jazz-cat.jpg" width="900" height="1200" alt="Jazz in a black beanie, wide-eyed, holding up a tabby cat whose mouth is wide open"></div></div></section>
+  <section class="band read-first"><div class="wrap please"></div></section>
+</main>
+
+<footer class="band"><div class="wrap"><img src="img/squiggle-splorin-logo-student-dark.svg" alt="" width="120" height="131">
+<div><p>This website is a research tool for parents, families and patients. It isn’t medical or legal advice. In an emergency, call 911 or your local emergency number.</p>
+<p><a href="#books">Books</a><a href="#learn">Learn more</a><a href="#about">About</a></p><p class="note">squigglesplorin.com</p></div></div></footer>
+
+<template id="please"><h2>Please read this first</h2><div class="cols">
+<p>This website is a research tool for parents, families and patients. It is for learning only. It isn’t medical or legal advice, and it doesn’t take the place of your own doctor, care team or lawyer.</p>
+<p><span class="stu">(student)</span> Dr. Jazz is a medical student, not a licensed doctor, and using this site doesn’t make Jazz your doctor. Always ask your care team before starting, stopping or changing a treatment, or joining a clinical trial.</p>
+<p>We link to other organizations and to clinical trials so that you can find them. A link isn’t a recommendation, and we don’t control what other websites say. Information changes, so check the date on each page.</p></div>
+<p><b>In an emergency, call 911 or your local emergency number.</b></p></template>
+<script src="site.js"></script>
+</body></html>
