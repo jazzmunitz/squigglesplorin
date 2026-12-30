@@ -2,6 +2,7 @@
 @font-face{font-family:Andika;font-weight:700;src:url(fonts/Andika-b.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Andika;font-style:italic;src:url(fonts/Andika-i.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Andika;font-weight:700;font-style:italic;src:url(fonts/Andika-bi.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Grandstander;src:url(fonts/Grandstander-r.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Caprasimo;src:url(fonts/Caprasimo-r.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Gochi;src:url(fonts/GochiHand.woff2) format("woff2");font-display:swap}
 :root{--navy:#0b1a35;--sea:#17305c;--yellow:#ffd75e;--cream:#fff6e2;--pink:#f9c3cd;--berry:#a02f57;--ink:#0b1a35}
@@ -153,3 +154,6 @@ figure{margin:0;min-height:0;position:relative}
 }
 @media(prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}.ghost{display:none}.twinkle i{opacity:.6}}
 .say{color:var(--berry);font:400 clamp(21px,2.1vw,27px)/1.3 Caprasimo,serif;margin:0 0 .8em;text-wrap:balance;max-width:24em}
+/* questions for the listener, read out loud */
+.ask{font-family:Grandstander,Andika,sans-serif;font-style:normal;line-height:1;color:#a8391b}.dim .ask{color:#ffa58c}
+#words .try{background:#ffe08a;color:#a8391b;font-family:Grandstander,Andika,sans-serif}#words .try b{font-family:Andika,sans-serif}

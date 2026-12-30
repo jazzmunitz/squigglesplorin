@@ -2,7 +2,7 @@
 const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const keep={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
-const fmt=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
+const fmt=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(\([^*]+\))\*/g,'<em class="ask">$1</em>').replace(/\*(.+?)\*/g,'<i>$1</i>');
 const links=l=>l.map(([n,u])=>`<a class="lk" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('');
 const views=['home','books','read','book1','learn','about'];
 let L,B,page=0;
@@ -90,7 +90,7 @@ const show=async(n,way)=>{
   }
   $('#read').classList.toggle('at0',!page); w.classList.toggle('title',!page); w.classList.toggle('t',!page);
   w.classList.remove('go-next','go-back');
-  w.innerHTML=!page?titlePage():(p.c?`<h1>${esc(p.c)}</h1>`:'')+p.b.map(([k,t])=>k==='try'?`<p class="try"><b>Try it.</b> ${fmt(t)}</p>`:k==='nb'?`<p class="nb">${fmt(t)}</p>`:`<p${k==='end'?' class="end"':''}>${fmt(t)}</p>`).join('')+
+  w.innerHTML=!page?titlePage():(p.c?`<h1>${esc(p.c)}</h1>`:'')+p.b.map(([k,t])=>k==='try'?`<p class="try"><b>You try:</b> ${fmt(t)}</p>`:k==='nb'?`<p class="nb">${fmt(t)}</p>`:`<p${k==='end'?' class="end"':''}>${fmt(t)}</p>`).join('')+
     (page===B.length?'<p class="fin"><a class="btn" href="#book1">Get some hay</a><a class="btn" href="#book-1">Read it again</a></p>':'');
   if(way)w.classList.add(way>0?'go-next':'go-back');
   w.scrollTop=0; $('.spread').scrollTop=0;
