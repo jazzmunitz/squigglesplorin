@@ -58,7 +58,7 @@ const COVER={p:'book-1-cover',a:'Cover of Rio and the Strong House: Rio and Vagu
 const src=p=>`img/${p.p}.webp`, at=n=>n?B[n-1]:COVER, ready=new Map();
 // paintings are fetched and decoded ahead of time, so a page turn has nothing to wait for
 const fetchPic=n=>{
-  if(n<0||n>B.length)return;
+  if(n<0||n>B.length||!at(n).p)return;
   const u=src(at(n)); if(ready.has(u))return ready.get(u);
   const im=new Image(); im.src=u; const d=im.decode().catch(()=>{ready.delete(u)}); d.im=im; ready.set(u,d);
   if(ready.size>14)ready.delete(ready.keys().next().value);
@@ -77,7 +77,8 @@ const calm=matchMedia('(prefers-reduced-motion:reduce)');
 const show=async(n,way)=>{
   page=Math.min(Math.max(0,n),B.length);
   const here=page, p=at(page), im=$('#pic'), w=$('#words');
-  if(im.getAttribute('src')!==src(p)){
+  $('#read').classList.toggle('solo',!p.p); // a page with no painting
+  if(p.p&&im.getAttribute('src')!==src(p)){
     const d=fetchPic(page); let slow=setTimeout(()=>im.classList.add('wait'),60);
     d.then(()=>{clearTimeout(slow); if(page!==here)return;
       all('.ghost').forEach(g=>g.remove());
@@ -90,8 +91,8 @@ const show=async(n,way)=>{
   }
   $('#read').classList.toggle('at0',!page); w.classList.toggle('title',!page); w.classList.toggle('t',!page);
   w.classList.remove('go-next','go-back');
-  w.innerHTML=!page?titlePage():(p.c?`<h1>${esc(p.c)}</h1>`:'')+p.b.map(([k,t])=>k==='try'?`<p class="try"><b>You try:</b> ${fmt(t)}</p>`:k==='nb'?`<p class="nb">${fmt(t)}</p>`:`<p${k==='end'?' class="end"':''}>${fmt(t)}</p>`).join('')+
-    (page===B.length?'<p class="fin"><a class="btn" href="#book1">Get some hay</a><a class="btn" href="#book-1">Read it again</a></p>':'');
+  w.innerHTML=!page?titlePage():(p.c?`<h1>${esc(p.c)}</h1>`:'')+p.b.map(([k,t])=>k==='try'?`<p class="try"><b>You try:</b> ${fmt(t)}</p>`:k==='qr'?'<p class="fin"><a class="btn" href="#book1">Get some hay</a></p>':k==='nb'?`<p class="nb">${fmt(t)}</p>`:`<p${k==='end'?' class="end"':''}>${fmt(t)}</p>`).join('')+
+    (page===B.length?`<p class="fin">${p.b.some(b=>b[0]==='qr')?'':'<a class="btn" href="#book1">Get some hay</a>'}<a class="btn" href="#book-1">Read it again</a></p>`:'');
   if(way)w.classList.add(way>0?'go-next':'go-back');
   w.scrollTop=0; $('.spread').scrollTop=0;
   let c=page; while(c&&!B[c-1].c)c--; $('#jump').value=c;

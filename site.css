@@ -157,3 +157,6 @@ figure{margin:0;min-height:0;position:relative}
 /* questions for the listener, read out loud */
 .ask{font-family:Grandstander,Andika,sans-serif;font-style:normal;line-height:1;color:#a8391b}.dim .ask{color:#ffa58c}
 #words .try{background:#ffe08a;color:#a8391b;font-family:Grandstander,Andika,sans-serif}#words .try b{font-family:Andika,sans-serif}
+/* a page with no painting, like Hay at the end of the book */
+.solo .spread{grid-template-columns:minmax(0,1fr)}.solo figure{display:none}.solo #words{width:100%;max-width:46em;margin:0 auto}
+#about .split>img{object-position:50% 0}#words .fin+p{margin-top:28px}

@@ -2201,6 +2201,56 @@
 "a": "The whole island at night, with a light in every window",
 "c": "For the grown-up",
 "s": 1
+},
+{
+"b": [
+[
+"p",
+"*For curious cows and calves, and the people who feed them.*"
+],
+[
+"p",
+"Everybody in this book is made up, but the conditions, the wheelchairs and the soccer are real. So are the people who can help."
+],
+[
+"p",
+"**Dustin, Omar and Freya’s muscles:** Parent Project Muscular Dystrophy; Muscular Dystrophy Association"
+],
+[
+"p",
+"**Kofi’s brain and body:** Hope for HIE; Cerebral Palsy Foundation; Pediatric Cortical Visual Impairment Society"
+],
+[
+"p",
+"**Leon’s wheelchair soccer:** United States Power Soccer Association"
+],
+[
+"p",
+"**For big sisters like Rio:** Sibshops, from the Sibling Support Project"
+],
+[
+"p",
+"**Not sure where to start?** The Child Neurology Foundation can help you find people for almost any condition on the island."
+],
+[
+"p",
+"Press the button for links to all of these, and to more about the things in the pictures."
+],
+[
+"end",
+"Is your curiosity cow still hungry?"
+],
+[
+"qr",
+"squigglesplorin.com/book1"
+],
+[
+"p",
+"This page is a research tool for parents, families and patients. It isn’t medical or legal advice. These groups didn’t make this book. Please talk with your child’s own care team before making any decisions about their care."
+]
+],
+"c": "Hay",
+"s": 1
 }
 ]
 }
