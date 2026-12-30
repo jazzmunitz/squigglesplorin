@@ -7,6 +7,23 @@ const links=l=>l.map(([n,u])=>`<a class="lk" href="${esc(u)}" target="_blank" re
 const views=['home','books','read','book1','learn','about'];
 let L,B,page=0;
 
+// counts visits with GoatCounter: which page, which site sent them, screen width. No cookies. Never send what somebody types.
+const COUNT='squigglesplorin'; // the account name in https://NAME.goatcounter.com; empty means nothing is counted
+const counted=new Set(); let later, came=document.referrer.startsWith(location.origin)?'':document.referrer;
+const send=(p,t,e)=>{
+  if(!COUNT||!/^(www\.)?squigglesplorin\.com$/.test(location.hostname)||navigator.webdriver||keep.get('dont-count')||counted.has(p))return;
+  counted.add(p);
+  const q=new URLSearchParams({p,t,s:screen.width,rnd:Math.random().toString(36).slice(2,7)}); if(e)q.set('e','true'); if(came&&!e){q.set('r',came);came=''}
+  try{navigator.sendBeacon(`https://${COUNT}.goatcounter.com/count?${q}`)}catch{}
+};
+// the first page counts right away; after that, a page counts once somebody stays on it, so flipping through doesn't
+const count=(p,t)=>{clearTimeout(later); if(counted.size)later=setTimeout(send,1200,p,t); else send(p,t)};
+const NAMES={home:['/','Front page'],books:['/books','All the books'],book1:['/hay-book-1','Hay for Book 1'],learn:['/learn','Find a condition'],about:['/about','About']};
+{
+  const h=location.hash; if(h==='#dont-count-me')keep.set('dont-count',1); if(h==='#count-me')keep.set('dont-count','');
+  if(keep.get('dont-count'))all('.counts').forEach(e=>e.textContent='Visits from this device aren’t counted.');
+}
+
 all('.please').forEach(e=>e.append($('#please').content.cloneNode(true)));
 
 const loadLinks=fetch('data/links.json').then(r=>r.json()).then(d=>{
@@ -81,6 +98,7 @@ const show=async(n,way)=>{
   $('#num').textContent=page?`${page} of ${B.length}`:'Cover'; $('.track i').style.transform=`scaleX(${page/B.length})`;
   $('#prev').disabled=!page; $('#next').disabled=page===B.length;
   if(page)keep.set('book-1-page',page);
+  count(page?`/book-1/page-${page}`:'/book-1',page?`Book 1, page ${page} of ${B.length}`:'Book 1, cover');
   await fetchPic(page); for(const k of[1,2,-1,3])if(page===here)await fetchPic(here+k);
 };
 const turn=d=>{const n=page+d; if(B&&n>=0&&n<=B.length){history.replaceState(null,'',n?`#book-1-page-${n}`:'#book-1');show(n,d)}};
@@ -107,6 +125,7 @@ const route=()=>{
   all('header nav a').forEach(a=>a.hash.slice(1)===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   let done;
   if(m){const n=+(m[1]||0); done=loadBook().then(()=>{show(n,was==='read'&&n!==page?n-page:0);return fetchPic(n)}).catch(()=>{$('#words').textContent='The book didn’t load. Please try again.'})}
+  if(NAMES[v])count(...NAMES[v]);
   if(was!==v||v!=='read')scrollTo(0,0);
   return done;
 };
@@ -128,5 +147,6 @@ const go=()=>{
 };
 root.classList.add('fresh');
 addEventListener('hashchange',go); route();
+if(location.search==='?qr'){send('qr-book-1','Scanned the code in Book 1',1);history.replaceState(null,'','/'+location.hash)}
 addEventListener('load',()=>setTimeout(()=>loadBook().then(()=>fetchPic(0)).catch(()=>{}),800));
 }

@@ -72,6 +72,7 @@ input,select{font:17px Andika,Verdana,sans-serif;min-height:48px;border:2px soli
 .res{display:grid;grid-template-columns:1fr 1fr;gap:4px 40px;padding:18px 0;border-top:1px solid #0b1a3533}
 .res h2{font-size:21px;margin:0 0 4px}.res p{margin:0;font-size:16px}
 footer .wrap{display:flex;gap:28px;align-items:center;flex-wrap:wrap}footer .wrap>div{flex:1 1 300px}footer a{margin-right:20px;display:inline-block;padding:6px 0}
+footer .counts a{margin:0;padding:0;display:inline}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .stu{display:inline-block;font:400 1.12em/1 Gochi,"Comic Sans MS",cursive;color:var(--berry);transform:rotate(-5deg) translateY(-.06em);margin-right:.08em}
 .artist{border:2px dashed var(--berry);border-radius:14px;padding:16px 20px}
