@@ -103,7 +103,7 @@ const route=()=>{
   const {m,v}=parse();
   const was=views.find(x=>!document.getElementById(x).hidden);
   views.forEach(x=>document.getElementById(x).hidden=x!==v);
-  root.classList.toggle('reading',v==='read');
+  root.classList.toggle('reading',v==='read'); root.classList.toggle('front',v==='home');
   all('header nav a').forEach(a=>a.hash.slice(1)===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   let done;
   if(m){const n=+(m[1]||0); done=loadBook().then(()=>{show(n,was==='read'&&n!==page?n-page:0);return fetchPic(n)}).catch(()=>{$('#words').textContent='The book didn’t load. Please try again.'})}

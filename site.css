@@ -27,6 +27,7 @@ header nav{display:flex;gap:clamp(2px,2vw,18px)}
 header nav a{padding:10px;text-decoration:none;font-weight:700;border-radius:8px}
 header nav a:hover,header nav a[aria-current]{color:var(--yellow);text-decoration:underline}
 header img{width:78px;height:auto}
+.front .logo{display:none}.front header{justify-content:flex-end}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 24px;border:2px solid var(--yellow);border-radius:99px;background:var(--yellow);color:var(--ink);font:700 17px/1.2 Andika,Verdana,sans-serif;text-decoration:none;cursor:pointer;text-align:center}
 .btn:hover{background:#fff}.two{background:var(--navy);color:#fff}.two:hover{color:var(--ink)}
 .cream .btn{background:var(--berry);border-color:var(--berry);color:#fff}.cream .btn:hover{background:var(--navy);border-color:var(--navy)}
