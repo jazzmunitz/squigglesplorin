@@ -32,7 +32,7 @@
 ],
 [
 "p",
-"“Maybe,” said Mama, who was upside down behind the couch, looking for the lamp."
+"“Maybe,” said Mama, who was upside down behind the couch, looking for Cajal's favorite mouse. (Cajal is the cat. He's got nine toy mice. It has to be *that* one.)"
 ],
 [
 "p",
@@ -119,14 +119,21 @@
 [
 "p",
 "Mama looked at Papa, and Papa looked at Mama. They had one of those talks that grown-ups have with only their eyebrows. And then Papa went and got the other end of her bed."
+]
 ],
+"p": "bump",
+"a": "Rio awake in bed, and Kofi asleep in his crib",
+"c": "Badump bump"
+},
+{
+"b": [
 [
 "p",
 "So now it's their room. And Rio's old room is the playroom, and that's where the moon ball lives, when it feels like it."
 ],
 [
 "p",
-"Down on the rug by the crib, there were two more people snoring. One was Golgi. He's an Italian greyhound, so he's mostly legs, and he wears a sweater, even in the summer. The other one was Cajal. He's a cat, and he's orange. Golgi and Cajal have never agreed about anything, not *once*, except for that rug. They were asleep in a heap. Golgi snored in, and Cajal snored out."
+"Down on the rug by the crib, there were two more people snoring. One was Golgi. He's an Italian greyhound, so he's mostly legs, and he wears a sweater, even in the summer. The other one was Cajal. He's orange, and he's mostly fur. Golgi and Cajal have never agreed about anything, not *once*, except for that rug. They were asleep in a heap. Golgi snored in, and Cajal snored out."
 ],
 [
 "p",
@@ -161,9 +168,8 @@
 "*Knock, knock.*"
 ]
 ],
-"p": "bump",
-"a": "Rio awake in bed, and Kofi asleep in his crib",
-"c": "Badump bump"
+"p": "movebed",
+"a": "Papa moving Rio's bed into Kofi's room"
 },
 {
 "b": [
@@ -211,7 +217,11 @@
 ],
 [
 "p",
-"“Are you a mouse?”"
+"“Are you one of Cajal's mice?” said Rio. “Did you come to *life?*”"
+],
+[
+"p",
+"Down on the rug, Cajal didn't wake up. But the very end of his tail curled."
 ],
 [
 "p",
@@ -607,7 +617,7 @@
 "b": [
 [
 "p",
-"The question stayed down at the dock, chewing. A good question will take you right to where you need to go. But you've got to go in and find out for yourself."
+"The question stayed down at the dock. A question can *smell* an answer, but she can't go in and get it. You've got to do that bit yourself, and bring her back something good."
 ],
 [
 "p",
@@ -1418,6 +1428,10 @@
 [
 "p",
 "Underneath, somebody else had drawn a cat wearing a sombrero."
+],
+[
+"p",
+"And on the page after that there was a cow. She was only in pencil, and she was looking the other way. *I'VE BEEN FEEDING THIS ONE FOR AGES*, it said, *AND I JUST CAN'T GET HER TO MOO. ANY IDEAS?* Whoever it was hadn't put a name. They'd only signed it with a squiggle."
 ]
 ],
 "p": "kiss",
@@ -1504,7 +1518,7 @@
 ]
 ],
 "p": "piano",
-"a": "A piano as big as a house, made out of ropes"
+"a": "The pianist from the Everybody Book, playing on a concert stage in his wheelchair"
 },
 {
 "b": [
@@ -1987,7 +2001,7 @@
 ]
 ],
 "p": "rescue",
-"a": "Rio pulling the turtle pool out from behind the bikes, while Mama holds Kofi"
+"a": "Rio pulling the turtle pool out from behind the bikes, while Kofi watches from his wheelchair"
 },
 {
 "b": [
@@ -2074,7 +2088,14 @@
 [
 "p",
 "“Hang on,” said Rio."
+]
 ],
+"c": "What kind of a day",
+"p": "playroom",
+"a": "The playroom, with Cajal in the turtle pool and Golgi climbing in"
+},
+{
+"b": [
 [
 "p",
 "She went to the drawer, and she got out another one. It was the dinosaur one, with the little stitches on the front, in the shape of a heart. She held up the stars on this side, and she held up the dinosaur on that side, and she sat down where he could see her."
@@ -2100,7 +2121,6 @@
 "“*Eh*,” said Kofi."
 ]
 ],
-"c": "What kind of a day",
 "p": "shirts",
 "a": "Rio holding up two shirts, and Kofi choosing"
 },
