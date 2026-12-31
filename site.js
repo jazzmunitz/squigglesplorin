@@ -29,7 +29,7 @@ all('.please').forEach(e=>e.append($('#please').content.cloneNode(true)));
 const loadLinks=fetch('data/links.json').then(r=>r.json()).then(d=>{
   L=d;
   $('#shelf').innerHTML=d.houses.map(h=>h.n===1?
-    `<div class="house one"><a href="#book-1"><img src="img/book-1-cover.webp" alt="Book 1 cover"></a><div><h2>Book 1: Rio and the Strong House</h2><p>${esc(h.a)}</p><p class="go"><a class="btn" href="#book-1">Read it free</a><a class="btn line" href="#book1">Hay: learn more</a></p></div></div>`:
+    `<div class="house one"><a href="#book-1"><img src="img/book-1-cover.webp?v=51333e7d" alt="Book 1 cover"></a><div><h2>Book 1: Rio and the Strong House</h2><p>${esc(h.a)}</p><p class="go"><a class="btn" href="#book-1">Read it free</a><a class="btn line" href="#book1">Hay: learn more</a></p></div></div>`:
     `<div class="house"><h2>${h.n}. ${esc(h.h)}</h2><p>${esc(h.a)}</p><p class="st">Story in the works</p></div>`).join('');
   $('#links1').innerHTML=d.book1.map(g=>`<div class="grp"><h2>${esc(g.g)}</h2><div class="items">${g.items.map(i=>
     `<div><h3>${esc(i.in)}</h3><p class="who">${esc(i.who)}</p><p>${esc(i.d)}</p>${links(i.l)}</div>`).join('')}</div></div>`).join('')+
