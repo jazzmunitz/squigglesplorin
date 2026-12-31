@@ -809,6 +809,488 @@
 "First list of links put together. Clinical trial searches added. Hay added: support groups, library books, and things made by scientists for kids."
 ]
 ]
+},
+{
+"n": 2,
+"t": "Rio and the Bell House",
+"a": "Spinal muscular atrophy (SMA), spinal cord injury, transverse myelitis, cerebral palsy, the NICU",
+"cover": "Cover of Rio and the Bell House: Rio swings through a sunset sky on a long glowing golden nerve cable, with Vagus hanging wide-eyed from its tail with his lantern. Beside them the colossal round stone Bell House rises off the top of the page, with little ringers on every balcony, and Cordelia, tiny, laughs with her walker at its door",
+"real": "the conditions, the wheelchairs and the kneeling bus are real",
+"img": "cord-hay",
+"alt": "Rio feeding hay to a small question cow by the boat",
+"checked": "December 31, 2026",
+"links": [
+{
+"g": "People to talk to",
+"items": [
+{
+"in": "Sibshops",
+"who": "For brothers and sisters",
+"l": [
+[
+"Find a Sibshop",
+"https://siblingsupport.org/sibshops/find-a-sibshop-near-you/"
+]
+],
+"d": "Groups where siblings meet other siblings. Some are in person and some are online."
+},
+{
+"in": "Hand to Hold",
+"who": "For parents who are in the NICU, or were",
+"l": [
+[
+"See the support groups",
+"https://handtohold.org/nicu-family-support/nicu-support-groups/"
+]
+],
+"d": "Free support groups on video, during a NICU stay and after it. In English and Spanish."
+},
+{
+"in": "Cure SMA chapters",
+"who": "For SMA families",
+"l": [
+[
+"Find a chapter",
+"https://www.curesma.org/chapters/"
+]
+],
+"d": "Local groups run by volunteers who know what it’s like."
+},
+{
+"in": "Reeve Foundation peer mentors",
+"who": "For anyone living with paralysis, and their families",
+"l": [
+[
+"Ask for a mentor",
+"https://www.christopherreeve.org/todays-care/get-support/get-a-peer-mentor/"
+]
+],
+"d": "Free one-to-one time with a mentor. Family members can ask for one, too."
+},
+{
+"in": "SRNA Peer Connect",
+"who": "For transverse myelitis families",
+"l": [
+[
+"Ask for a match",
+"https://wearesrna.org/our-programs/peer-connect/"
+]
+],
+"d": "Matches grown-ups, and parents of a child with it, with a trained volunteer."
+},
+{
+"in": "Parent to Parent",
+"who": "For parents, any disability or health need",
+"l": [
+[
+"Find your state",
+"https://www.p2pusa.org/parents/"
+]
+],
+"d": "Matches you with another parent for one-to-one support."
+}
+]
+},
+{
+"g": "Learn CPR, with breaths",
+"items": [
+{
+"in": "A class with practice",
+"who": "American Heart Association",
+"l": [
+[
+"See the course",
+"https://cpr.heart.org/en/courses/heartsaver-pediatric-first-aid-cpr-aed-course-options"
+],
+[
+"Find a class near you",
+"https://atlas.heart.org/"
+]
+],
+"d": "Heartsaver Pediatric First Aid CPR AED covers babies, children and grown-ups, and what to do after drowning. All in a classroom, or partly online with a hands-on session."
+},
+{
+"in": "A kit to use at home",
+"who": "American Heart Association",
+"l": [
+[
+"See the kit",
+"https://cpr.heart.org/en/courses/infant-cpr-anytime-training-kits"
+]
+],
+"d": "Infant CPR Anytime comes with a practice baby. It teaches breaths, and helping a baby who is choking, in English and Spanish. It doesn’t give a course card."
+},
+{
+"in": "The steps for a child or a baby",
+"who": "American Red Cross",
+"l": [
+[
+"Read the steps",
+"https://www.redcross.org/take-a-class/cpr/performing-cpr/child-baby-cpr"
+]
+],
+"d": "A page to read through, breaths included. Reading isn’t the same as practicing, so it links to classes, too."
+},
+{
+"in": "Why breaths matter after drowning",
+"who": "HealthyChildren.org, from the American Academy of Pediatrics",
+"l": [
+[
+"Read about it",
+"https://www.healthychildren.org/English/news/Pages/cpr-for-drowning-updated-guidance.aspx"
+]
+],
+"d": "What the guidance says for parents. If you can’t give breaths, hands-only CPR still helps until help comes."
+}
+]
+},
+{
+"g": "Books from the library",
+"items": [
+{
+"in": "Not So Different",
+"who": "Shane Burcaw, photographs by Matt Carr",
+"l": [
+[
+"Find it at a library",
+"https://search.worldcat.org/search?q=Not%20So%20Different%20Shane%20Burcaw"
+]
+],
+"d": "Shane has SMA and a power wheelchair, and he answers the questions kids really ask."
+},
+{
+"in": "Fastest Woman on Earth",
+"who": "Francesca Cavallo, pictures by Luis San Vicente",
+"l": [
+[
+"Find it at a library",
+"https://search.worldcat.org/search?q=Fastest%20Woman%20on%20Earth%20Tatyana%20McFadden%20Cavallo"
+]
+],
+"d": "The true story of Tatyana McFadden, who was born with spina bifida and became a champion wheelchair racer."
+},
+{
+"in": "Waiting for Max",
+"who": "Emily Rosen, pictures by Esther Diana",
+"l": [
+[
+"Find it at a library",
+"https://search.worldcat.org/search?q=Waiting%20for%20Max%20Emily%20Rosen"
+]
+],
+"d": "Louise’s baby brother comes early and stays in the NICU, so she makes plans to bring him home."
+},
+{
+"in": "Waiting for Baby: A Sibling Visits the NICU",
+"who": "Jennifer Bracci, pictures by Angie Jones",
+"l": [
+[
+"Find it at a library",
+"https://search.worldcat.org/search?q=Waiting%20for%20Baby%20A%20Sibling%20Visits%20the%20NICU%20Bracci"
+]
+],
+"d": "A NICU nurse’s rhyming book about the machines, the alarms and the tiny babies."
+}
+]
+},
+{
+"g": "Made by scientists, for kids",
+"items": [
+{
+"in": "Some Walk, I Roll. Let’s Learn Why",
+"who": "To read, for school-age kids",
+"l": [
+[
+"Read it free (PDF)",
+"https://www.christopherreeve.org/wp-content/uploads/2024/05/School-Age-SCI-Book-5-2024-online-A.pdf"
+]
+],
+"d": "What the spinal cord does, and how a body changes when it’s hurt. Free from the Reeve Foundation and Kennedy Krieger Institute."
+},
+{
+"in": "See What We Can Do, See Where We Can Go!",
+"who": "To read, for little kids",
+"l": [
+[
+"Read it free (PDF)",
+"https://www.christopherreeve.org/wp-content/uploads/2024/05/Reeve-Preschool-Booklet-4-2024-online_MA_Final.pdf"
+]
+],
+"d": "The preschool one, from the same people. You and a giraffe have the same number of neck bones."
+},
+{
+"in": "What Is Spinal Cord Injury?",
+"who": "To read, from Frontiers for Young Minds",
+"l": [
+[
+"Read it free",
+"https://kids.frontiersin.org/articles/10.3389/frym.2017.00017"
+]
+],
+"d": "How the cord carries messages, and what scientists are trying. A 10-year-old checked it before it came out."
+},
+{
+"in": "Science Trek: Nervous System",
+"who": "To watch, 29 minutes",
+"l": [
+[
+"Watch on PBS",
+"https://www.pbs.org/video/science-trek-nervous-system"
+]
+],
+"d": "A neurologist answers students’ questions, from Idaho Public Television."
+},
+{
+"in": "3D Brain",
+"who": "To spin around",
+"l": [
+[
+"Open the brain",
+"https://www.brainfacts.org/3dbrain"
+]
+],
+"d": "A brain you can turn and take apart, from the Society for Neuroscience."
+}
+]
+},
+{
+"g": "The spinal cord",
+"items": [
+{
+"in": "Spinal muscular atrophy (SMA)",
+"who": "Cordelia, Minh and Jada",
+"l": [
+[
+"Cure SMA",
+"https://www.curesma.org/infants-and-children/"
+],
+[
+"If you were just told",
+"https://www.curesma.org/newly-diagnosed/"
+]
+],
+"d": "Information packets, a family support team, and wheelchairs and bath chairs to borrow for free."
+},
+{
+"in": "Newborn screening for SMA",
+"who": "Every new baby",
+"l": [
+[
+"Cure SMA",
+"https://curesma.org/newborn-screening-for-sma"
+]
+],
+"d": "Every state now checks babies for SMA soon after birth, so that treatment can start early."
+},
+{
+"in": "Spinal cord injury",
+"who": "Kai",
+"l": [
+[
+"Christopher & Dana Reeve Foundation",
+"https://www.christopherreeve.org/todays-care/living-with-paralysis/for-parents/"
+],
+[
+"More links for parents",
+"https://facingdisability.com/resources/pediatric-spinal-cord-injury"
+]
+],
+"d": "Rehab programs, school, insurance and a free guide, for parents of a child with paralysis."
+},
+{
+"in": "The sudden pounding headache",
+"who": "Kai, and anyone with a cord injury in the neck or upper back",
+"l": [
+[
+"Print the card",
+"https://www.christopherreeve.org/todays-care/living-with-paralysis/free-resources-and-downloads/wallet-cards/"
+],
+[
+"Read about it in children",
+"https://blog.christopherreeve.org/en/autonomic-dysreflexia-in-pediatrics"
+]
+],
+"d": "It’s called autonomic dysreflexia, and it’s an emergency. There’s a card to carry for children, in many languages."
+},
+{
+"in": "Transverse myelitis",
+"who": "Frank",
+"l": [
+[
+"Siegel Rare Neuroimmune Association",
+"https://wearesrna.org/living-with-myelitis/disease-information/transverse-myelitis/"
+],
+[
+"Family camp",
+"https://wearesrna.org/shaping-the-future/our-programs/quality-of-life-family-camp/"
+]
+],
+"d": "What it is, how it’s found and treated, and a free family camp for children who have it."
+}
+]
+},
+{
+"g": "Kofi, and babies in the NICU",
+"items": [
+{
+"in": "Cerebral palsy",
+"who": "Kofi",
+"l": [
+[
+"CP Resource",
+"https://cpresource.org/"
+],
+[
+"Cerebral Palsy Foundation",
+"https://www.cerebralpalsyfoundation.org/"
+]
+],
+"d": "Therapy, mobility equipment, braces and accessible design."
+},
+{
+"in": "HIE, when a baby’s brain runs low on oxygen",
+"who": "Kofi",
+"l": [
+[
+"Hope for HIE",
+"https://hopeforhie.org/newlydiagnosed/"
+]
+],
+"d": "Peer mentors, monthly support groups and local help."
+},
+{
+"in": "Milk for NICU babies",
+"who": "The nice mamas who share",
+"l": [
+[
+"Find a milk bank",
+"https://hmbana.org/find-a-milk-bank/overview.html"
+]
+],
+"d": "Nonprofit milk banks across the United States and Canada, for giving milk or asking about it."
+}
+]
+},
+{
+"g": "Things in the pictures",
+"items": [
+{
+"in": "Medicine in the back",
+"who": "Cordelia and the shrimps",
+"l": [
+[
+"Children’s Minnesota",
+"https://www.childrensmn.org/educationmaterials/parents/article/16837/spinal-tap-lumbar-puncture/"
+],
+[
+"Nemours KidsHealth",
+"https://www.nemours.org/kidshealth/parents/articles/emmi-lumbar-puncture.html"
+]
+],
+"d": "The curl, the numbing cream and the tiny needle. This page is about a spinal tap, which is done the same way."
+},
+{
+"in": "Wheelchair sports",
+"who": "Kai",
+"l": [
+[
+"Move United",
+"https://moveunitedsport.org/locations/"
+]
+],
+"d": "More than 200 local places to race, play and swim, searchable by sport."
+},
+{
+"in": "Buses, lifts and ramps",
+"who": "Frank and Cordelia",
+"l": [
+[
+"Federal Transit Administration",
+"https://www.transit.dot.gov/may-passenger-disability-who-does-not-use-wheelchair-be-required-disclose-their-disability-using"
+]
+],
+"d": "You can ask for the lift or the ramp even if you don’t use a wheelchair, and you don’t have to say why."
+},
+{
+"in": "Handbells",
+"who": "Jada",
+"l": [
+[
+"Handbell Musicians of America",
+"https://handbellmusicians.org/connect/handbell-ensembles/"
+]
+],
+"d": "Groups that ring together, listed by state."
+},
+{
+"in": "Feet first",
+"who": "Kai’s T-shirt",
+"l": [
+[
+"Shepherd Center",
+"https://www.shepherd.org/education/injury-prevention/diving-risks"
+]
+],
+"d": "Why diving into water you don’t know is so risky."
+},
+{
+"in": "Trying or borrowing equipment",
+"who": "Everybody",
+"l": [
+[
+"AT3 Center",
+"https://at3center.net/state-at-programs/"
+]
+],
+"d": "Every state’s assistive technology program."
+}
+]
+},
+{
+"g": "Families",
+"items": [
+{
+"in": "Any condition at all",
+"who": "Not sure where to start?",
+"l": [
+[
+"Child Neurology Foundation",
+"https://www.childneurologyfoundation.org/disorder-directory/"
+]
+],
+"d": "A directory of conditions, plus free peer support."
+}
+]
+}
+],
+"trials": [
+[
+"Spinal muscular atrophy",
+"Spinal Muscular Atrophy",
+35
+],
+[
+"Spinal cord injury",
+"Spinal Cord Injuries",
+214
+],
+[
+"Transverse myelitis",
+"Transverse Myelitis",
+17
+],
+[
+"Cerebral palsy",
+"Cerebral Palsy",
+110
+]
+],
+"news": [
+[
+"December 31, 2026",
+"First list of links put together, with CPR courses that teach breaths, and clinical trial searches."
+]
+]
 }
 ]
 }
