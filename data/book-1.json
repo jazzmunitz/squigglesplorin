@@ -1804,7 +1804,14 @@
 [
 "p",
 "And sitting along the edge of the tub, in a row, with their feet in the bubbles, were Omar, and Vagus, and Omar's dad, who was still asleep. Freya had the end with the taps."
+]
 ],
+"c": "Betty",
+"p": "betty",
+"a": "Betty in the flying bathtub, in her flowery swimming cap"
+},
+{
+"b": [
 [
 "p",
 "“THIS IS MY FRIEND!” yelled Omar. “THIS IS THE *BATHTUB!*”"
@@ -1820,14 +1827,7 @@
 [
 "p",
 "So Dustin gave it a pull. It went over about six pulleys, so he only needed the one hand. *Creeeak*, went the bathtub. *Creeeak. Creeeak.* She waved the whole way up. So did Omar."
-]
 ],
-"c": "Betty",
-"p": "betty",
-"a": "Betty in the flying bathtub, in her flowery swimming cap"
-},
-{
-"b": [
 [
 "p",
 "“That's Betty,” said Dustin. “I met her at the warm pool, in my town. It's like a bath that's as big as a room. She does her laps backwards, and she talks to everybody. Hers is a different kind from mine, hers came on when she was grown up. I was scared of the deep bit. And she says to me, *In here, nobody weighs a thing.*”"
@@ -1839,7 +1839,13 @@
 [
 "p",
 "“That's who it *was!*” he said. “It was *Betty!* It's just like in the soup!”"
+]
 ],
+"p": "pull",
+"a": "Dustin pulling the bathtub up with one hand, with everybody on the edge"
+},
+{
+"b": [
 [
 "p",
 "The bathtub bumped up against the crow's nest. Everybody climbed out, and Omar's dad got rolled. Betty didn't get out."
