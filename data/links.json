@@ -1,797 +1,814 @@
 {
- "checked": "December 29, 2026",
- "book1": [
-  {
-   "g": "People to talk to",
-   "items": [
-    {
-     "in": "Sibshops",
-     "who": "For brothers and sisters",
-     "l": [
-      [
-       "Find a Sibshop",
-       "https://siblingsupport.org/sibshops/find-a-sibshop-near-you/"
-      ]
-     ],
-     "d": "Groups where siblings meet other siblings. Some are in person and some are online."
-    },
-    {
-     "in": "Hope for HIE",
-     "who": "For parents",
-     "l": [
-      [
-       "See the support groups",
-       "https://hopeforhie.org/events"
-      ],
-      [
-       "Ask for a parent mentor",
-       "https://hopeforhie.org/parents/get-connected/#peer_support_mentorship_newly_diagnosed_families"
-      ]
-     ],
-     "d": "Monthly support groups on video, and one-to-one time with a trained parent mentor."
-    },
-    {
-     "in": "PPMD Connect",
-     "who": "For Duchenne and Becker families",
-     "l": [
-      [
-       "Find a local group",
-       "https://www.parentprojectmd.org/get-involved/connect/find-a-local-connect-group/"
-      ]
-     ],
-     "d": "More than 30 local groups run by parents."
-    },
-    {
-     "in": "Parent to Parent",
-     "who": "For parents, any disability or health need",
-     "l": [
-      [
-       "Find your state",
-       "https://www.p2pusa.org/parents/"
-      ]
-     ],
-     "d": "Matches you with another parent for one-to-one support."
-    }
-   ]
-  },
-  {
-   "g": "Books from the library",
-   "items": [
-    {
-     "in": "Dan & DMD",
-     "who": "Joseph Yasmeh, pictures by Libra Yasmeh",
-     "l": [
-      [
-       "Find it at a library",
-       "https://search.worldcat.org/search?q=Dan%20%26%20DMD%20Yasmeh"
-      ]
-     ],
-     "d": "A cheerful boy with Duchenne tells you about his life and his feelings."
-    },
-    {
-     "in": "My Friend Suhana",
-     "who": "Shaila and Aanyah Abdullah",
-     "l": [
-      [
-       "Find it at a library",
-       "https://search.worldcat.org/search?q=My%20Friend%20Suhana%20Abdullah"
-      ]
-     ],
-     "d": "Two seven-year-olds become friends. One of them has cerebral palsy."
-    },
-    {
-     "in": "We Move Together",
-     "who": "Kelly Fritsch and Anne McGuire, pictures by Eduardo Trejos",
-     "l": [
-      [
-       "Find it at a library",
-       "https://search.worldcat.org/search?q=We%20Move%20Together%20Fritsch%20McGuire"
-      ]
-     ],
-     "d": "Kids with all kinds of bodies find clever ways around everyday obstacles."
-    },
-    {
-     "in": "All the Way to the Top",
-     "who": "Annette Bay Pimentel, pictures by Nabi H. Ali",
-     "l": [
-      [
-       "Find it at a library",
-       "https://search.worldcat.org/title/1129158964"
-      ]
-     ],
-     "d": "The true story of Jennifer Keelan-Chaffins, who joined the Capitol Crawl for disability rights."
-    }
-   ]
-  },
-  {
-   "g": "Made by scientists, for kids",
-   "items": [
-    {
-     "in": "The Pop and Color of Our Electrified Muscles",
-     "who": "To read, from Frontiers for Young Minds",
-     "l": [
-      [
-       "Read it free",
-       "https://kids.frontiersin.org/articles/10.3389/frym.2022.742590"
-      ]
-     ],
-     "d": "How scientists listen to muscles. Kids aged 8 to 13 checked it before it came out."
-    },
-    {
-     "in": "The “Little Person” in the Brain",
-     "who": "To read, from Frontiers for Young Minds",
-     "l": [
-      [
-       "Read it free",
-       "https://kids.frontiersin.org/articles/10.3389/frym.2022.750301"
-      ]
-     ],
-     "d": "The map in your brain that helps you move. Kids checked this one, too."
-    },
-    {
-     "in": "Science Trek: Muscles",
-     "who": "To watch, 29 minutes",
-     "l": [
-      [
-       "Watch on PBS",
-       "https://www.pbs.org/video/science-trek-muscles"
-      ]
-     ],
-     "d": "A doctor answers students’ questions about muscles, from Idaho Public Television."
-    },
-    {
-     "in": "Neuroscience for Kids",
-     "who": "To do",
-     "l": [
-      [
-       "Try some",
-       "https://faculty.washington.edu/chudler/neurok.html"
-      ]
-     ],
-     "d": "Experiments and activities from Eric Chudler, a scientist at the University of Washington."
-    },
-    {
-     "in": "3D Brain",
-     "who": "To spin around",
-     "l": [
-      [
-       "Open the brain",
-       "https://www.brainfacts.org/3dbrain"
-      ]
-     ],
-     "d": "A brain you can turn and take apart, from the Society for Neuroscience."
-    }
-   ]
-  },
-  {
-   "g": "Muscles",
-   "items": [
-    {
-     "in": "Duchenne muscular dystrophy",
-     "who": "Dustin and Omar",
-     "l": [
-      [
-       "Parent Project Muscular Dystrophy",
-       "https://www.parentprojectmd.org/care/for-families/for-newly-diagnosed/things-to-do-now/"
-      ]
-     ],
-     "d": "First steps after a diagnosis, care centers and school support."
-    },
-    {
-     "in": "Limb-girdle muscular dystrophy",
-     "who": "Freya",
-     "l": [
-      [
-       "Muscular Dystrophy Association",
-       "https://www.mda.org/disease/limb-girdle-muscular-dystrophy"
-      ]
-     ],
-     "d": "Symptoms, causes, types and research."
-    },
-    {
-     "in": "Muscle camp",
-     "who": "Dustin and Freya",
-     "l": [
-      [
-       "MDA Summer Camp",
-       "https://www.mda.org/summer-camp"
-      ]
-     ],
-     "d": "Free camp for ages 8 to 17 with a neuromuscular condition."
-    }
-   ]
-  },
-  {
-   "g": "Kofi’s brain and body",
-   "items": [
-    {
-     "in": "HIE, when a baby’s brain runs low on oxygen",
-     "who": "Kofi",
-     "l": [
-      [
-       "Hope for HIE",
-       "https://hopeforhie.org/newlydiagnosed/"
-      ]
-     ],
-     "d": "Peer mentors, monthly support groups and local help."
-    },
-    {
-     "in": "Cerebral palsy",
-     "who": "Kofi",
-     "l": [
-      [
-       "CP Resource",
-       "https://cpresource.org/"
-      ],
-      [
-       "Cerebral Palsy Foundation",
-       "https://www.cerebralpalsyfoundation.org/"
-      ]
-     ],
-     "d": "Therapy, mobility equipment, braces and accessible design."
-    },
-    {
-     "in": "CVI, when eyes work but the brain needs more time to see",
-     "who": "Kofi",
-     "l": [
-      [
-       "Pediatric Cortical Visual Impairment Society",
-       "https://pcvis.vision/families-and-caregivers/newly-diagnosed"
-      ],
-      [
-       "HealthyChildren.org",
-       "https://www.healthychildren.org/English/health-issues/conditions/eyes/Pages/cerebral-cortical-visual-impairment-what-parents-need-to-know.aspx"
-      ]
-     ],
-     "d": "A step-by-step guide for parents, and an overview of signs and services."
-    }
-   ]
-  },
-  {
-   "g": "Things in the pictures",
-   "items": [
-    {
-     "in": "Wheelchair soccer",
-     "who": "Leon",
-     "l": [
-      [
-       "United States Power Soccer Association",
-       "https://www.powersoccerusa.org/discover/find-a-team"
-      ]
-     ],
-     "d": "Teams listed by state."
-    },
-    {
-     "in": "Blood tests and numbing cream",
-     "who": "Dustin",
-     "l": [
-      [
-       "UCSF Benioff Children’s Hospitals",
-       "https://www.ucsfhealth.org/childrens/health-articles/comfort-promise-tools-young-kids"
-      ]
-     ],
-     "d": "When to put the cream on, comfortable holds and distraction."
-    },
-    {
-     "in": "Feeding tube and pump",
-     "who": "Kofi",
-     "l": [
-      [
-       "Nemours KidsHealth",
-       "https://www.nemours.org/kidshealth/parents/articles/g-tube.html"
-      ]
-     ],
-     "d": "What a G-tube is, how it’s placed, daily care and when to call."
-    },
-    {
-     "in": "Leg braces",
-     "who": "Kofi",
-     "l": [
-      [
-       "UCLA Health",
-       "https://www.uclahealth.org/medical-services/orthopedics-and-sports-medicine/cerebral-palsy/treatments/therapy-and-equipment"
-      ]
-     ],
-     "d": "How ankle-foot braces help."
-    },
-    {
-     "in": "Therapy in warm water",
-     "who": "Betty, Kofi and the turtle pool",
-     "l": [
-      [
-       "Cincinnati Children’s",
-       "https://cincinnatichildrens.org/service/o/ot-pt/aquatic-therapy"
-      ]
-     ],
-     "d": "How therapy in water works."
-    },
-    {
-     "in": "Trying or borrowing equipment",
-     "who": "Everybody",
-     "l": [
-      [
-       "AT3 Center",
-       "https://at3center.net/state-at-programs/"
-      ]
-     ],
-     "d": "Every state’s assistive technology program."
-    }
-   ]
-  },
-  {
-   "g": "Families",
-   "items": [
-    {
-     "in": "Brothers and sisters",
-     "who": "Rio",
-     "l": [
-      [
-       "Find a Sibshop",
-       "https://siblingsupport.org/sibshops/find-a-sibshop-near-you/"
-      ],
-      [
-       "Super Sibs",
-       "https://hopeforhie.org/supersibs/"
-      ]
-     ],
-     "d": "Events and activities made for siblings."
-    },
-    {
-     "in": "Any condition at all",
-     "who": "Not sure where to start?",
-     "l": [
-      [
-       "Child Neurology Foundation",
-       "https://www.childneurologyfoundation.org/disorder-directory/"
-      ]
-     ],
-     "d": "A directory of conditions, plus free peer support."
-    }
-   ]
-  }
- ],
- "trials": [
-  [
-   "Duchenne muscular dystrophy",
-   "Duchenne Muscular Dystrophy",
-   29
-  ],
-  [
-   "Limb-girdle muscular dystrophy",
-   "Limb-girdle Muscular Dystrophy",
-   5
-  ],
-  [
-   "Cerebral palsy",
-   "Cerebral Palsy",
-   110
-  ],
-  [
-   "HIE",
-   "Hypoxic-Ischemic Encephalopathy",
-   24
-  ]
- ],
- "houses": [
-  {
-   "n": 1,
-   "h": "The Strong House",
-   "a": "Duchenne, limb-girdle muscular dystrophy, cerebral palsy, HIE, CVI",
-   "l": []
-  },
-  {
-   "n": 2,
-   "h": "The Bell House",
-   "a": "Spinal muscular atrophy (SMA)",
-   "l": [
-    [
-     "Cure SMA",
-     "https://www.curesma.org/infants-and-children/"
-    ]
-   ]
-  },
-  {
-   "n": 3,
-   "h": "The Slow Post House",
-   "a": "Charcot-Marie-Tooth (CMT), Guillain-Barré",
-   "l": [
-    [
-     "CMT Association",
-     "https://www.cmtausa.org/"
-    ],
-    [
-     "GBS/CIDP Foundation",
-     "https://www.gbs-cidp.org/"
-    ]
-   ]
-  },
-  {
-   "n": 4,
-   "h": "The Crossing House",
-   "a": "Hemiplegia",
-   "l": [
-    [
-     "CHASA",
-     "https://chasa.org/we-can-help/"
-    ],
-    [
-     "International Alliance for Pediatric Stroke",
-     "https://iapediatricstroke.org/family-resources/"
-    ]
-   ]
-  },
-  {
-   "n": 5,
-   "h": "The House of Faces",
-   "a": "Moebius syndrome, myasthenia gravis, Bell’s palsy",
-   "l": [
-    [
-     "Moebius Syndrome Foundation",
-     "https://moebiussyndrome.org/what-is-moebius-syndrome/"
-    ],
-    [
-     "Myasthenia Gravis Foundation of America",
-     "https://myasthenia.org/living-with-mg/find-support/for-parents/"
-    ]
-   ]
-  },
-  {
-   "n": 6,
-   "h": "The Swaying House",
-   "a": "Ataxia, speech loss after brain surgery",
-   "l": [
-    [
-     "National Ataxia Foundation",
-     "https://www.ataxia.org/"
-    ],
-    [
-     "Together by St. Jude",
-     "https://together.stjude.org/en-us/treatment-tests-procedures/symptoms-side-effects/posterior-fossa-syndrome.html"
-    ]
-   ]
-  },
-  {
-   "n": 7,
-   "h": "The Water House",
-   "a": "Hydrocephalus",
-   "l": [
-    [
-     "Hydrocephalus Association",
-     "https://www.hydroassoc.org/parent-hydrocephalus-resources/"
-    ],
-    [
-     "Spina Bifida Association",
-     "https://www.spinabifidaassociation.org/"
-    ]
-   ]
-  },
-  {
-   "n": 8,
-   "h": "The House of Lamps",
-   "a": "Narcolepsy, sleep",
-   "l": [
-    [
-     "Wake Up Narcolepsy",
-     "https://www.wakeupnarcolepsy.org/blogs/pediatric-narcolepsy-expert-insight/"
-    ]
-   ]
-  },
-  {
-   "n": 9,
-   "h": "The Blinking House",
-   "a": "Absence epilepsy, EEG",
-   "l": [
-    [
-     "Epilepsy Foundation",
-     "https://www.epilepsy.com/what-is-epilepsy/seizure-types/absence-seizures"
-    ],
-    [
-     "KidsHealth on EEG",
-     "https://www.nemours.org/kidshealth/parents/articles/eeg.html"
-    ]
-   ]
-  },
-  {
-   "n": 10,
-   "h": "The Weather House",
-   "a": "Migraine, headache",
-   "l": [
-    [
-     "American Migraine Foundation",
-     "https://americanmigrainefoundation.org/resource-library/pediatric-migraine-parents/"
-    ]
-   ]
-  },
-  {
-   "n": 11,
-   "h": "The Popcorn House",
-   "a": "Tourette syndrome, tics",
-   "l": [
-    [
-     "Tourette Association of America",
-     "https://tourette.org/resources-for-families-and-community/"
-    ]
-   ]
-  },
-  {
-   "n": 12,
-   "h": "The Turning House",
-   "a": "Dystonia",
-   "l": [
-    [
-     "Dystonia Medical Research Foundation",
-     "https://dystonia-foundation.org/living-dystonia/parents/"
-    ]
-   ]
-  },
-  {
-   "n": 13,
-   "h": "The Patchwork House",
-   "a": "Focal epilepsy, epilepsy surgery",
-   "l": [
-    [
-     "Pediatric Epilepsy Surgery Alliance",
-     "https://epilepsysurgeryalliance.org/"
-    ]
-   ]
-  },
-  {
-   "n": 14,
-   "h": "The House of a Hundred Doors",
-   "a": "ADHD",
-   "l": [
-    [
-     "CHADD",
-     "https://chadd.org/for-parents/overview/"
-    ]
-   ]
-  },
-  {
-   "n": 15,
-   "h": "The House of Small Things",
-   "a": "Autism",
-   "l": [
-    [
-     "Autistic Self Advocacy Network",
-     "https://autisticadvocacy.org/resources/"
-    ]
-   ]
-  },
-  {
-   "n": 16,
-   "h": "The House of Wiggly Words",
-   "a": "Dyslexia",
-   "l": [
-    [
-     "International Dyslexia Association",
-     "https://dyslexiaida.org/"
-    ]
-   ]
-  },
-  {
-   "n": 17,
-   "h": "The House in the Back",
-   "a": "Cortical visual impairment (CVI)",
-   "l": [
-    [
-     "Pediatric CVI Society",
-     "https://pcvis.vision/families-and-caregivers/newly-diagnosed"
-    ]
-   ]
-  },
-  {
-   "n": 18,
-   "h": "The Long Afternoon House",
-   "a": "Fragile X, Down syndrome, Rett syndrome",
-   "l": [
-    [
-     "National Fragile X Foundation",
-     "https://fragilex.org/living-with-fragile-x/newly-diagnosed/"
-    ],
-    [
-     "NDSS",
-     "https://ndss.org/lifespan/understanding-a-diagnosis-of-down-syndrome"
-    ],
-    [
-     "International Rett Syndrome Foundation",
-     "https://www.rettsyndrome.org/families/newly-diagnosed/"
-    ]
-   ]
-  },
-  {
-   "n": 19,
-   "h": "The House of Spots",
-   "a": "Neurofibromatosis (NF1), tuberous sclerosis, Sturge-Weber, MRI",
-   "l": [
-    [
-     "Children’s Tumor Foundation",
-     "https://www.ctf.org/nf1/"
-    ],
-    [
-     "TSC Alliance",
-     "https://www.tscalliance.org/navigating-tsc/beginning-your-journey/childhood-diagnosis/"
-    ],
-    [
-     "Sturge-Weber Foundation",
-     "https://sturge-weber.org/"
-    ],
-    [
-     "KidsHealth on MRI",
-     "https://www.nemours.org/kidshealth/parents/articles/getting-mri.html"
-    ]
-   ]
-  },
-  {
-   "n": 20,
-   "h": "The House of Little Fires",
-   "a": "Mitochondrial disease, PKU",
-   "l": [
-    [
-     "UMDF",
-     "https://umdf.org/hub/"
-    ],
-    [
-     "National PKU Alliance",
-     "https://www.npkua.org/"
-    ]
-   ]
-  },
-  {
-   "n": 21,
-   "h": "The Weavers’ House",
-   "a": "MOG antibody disease, ADEM, multiple sclerosis",
-   "l": [
-    [
-     "Siegel Rare Neuroimmune Association",
-     "https://wearesrna.org/"
-    ],
-    [
-     "Child Neurology Foundation on MS",
-     "https://childneurologyfoundation.org/disorder/multiple-sclerosis"
-    ]
-   ]
-  },
-  {
-   "n": 22,
-   "h": "The Soft Landing House",
-   "a": "Concussion",
-   "l": [
-    [
-     "CDC HEADS UP",
-     "https://www.cdc.gov/heads-up/guidelines/returning-to-school.html"
-    ]
-   ]
-  },
-  {
-   "n": 23,
-   "h": "The House of Drawers",
-   "a": "Memory, temporal lobe epilepsy, encephalitis",
-   "l": [
-    [
-     "Encephalitis International",
-     "https://www.encephalitis.info/library-of-resources/information-for-children/"
-    ],
-    [
-     "Pediatric Epilepsy Surgery Alliance",
-     "https://epilepsysurgeryalliance.org/"
-    ]
-   ]
-  },
-  {
-   "n": 24,
-   "h": "The Upside-Down House",
-   "a": "Anti-NMDA receptor encephalitis, Sydenham chorea",
-   "l": [
-    [
-     "Encephalitis International",
-     "https://www.encephalitis.info/"
-    ]
-   ]
-  },
-  {
-   "n": 25,
-   "h": "The Telephone House",
-   "a": "Functional neurological disorder (FND)",
-   "l": [
-    [
-     "FND Hope",
-     "https://fndhope.org/"
-    ]
-   ]
-  },
-  {
-   "n": 26,
-   "h": "The Soft House",
-   "a": "Severe epilepsy, Lennox-Gastaut syndrome",
-   "l": [
-    [
-     "Seizure first aid",
-     "https://www.epilepsy.com/parents-and-caregivers/talking-kids-about-epilepsy/first-aid"
-    ],
-    [
-     "LGS Foundation",
-     "https://www.lgsfoundation.org/"
-    ],
-    [
-     "Danny Did Foundation",
-     "https://www.dannydid.org/"
-    ]
-   ]
-  },
-  {
-   "n": 27,
-   "h": "The Hidden House",
-   "a": "Seizures from the insula, SEEG",
-   "l": [
-    [
-     "A family’s SEEG story",
-     "https://epilepsysurgeryalliance.org/2025/02/27/seeg-surgery-drug-resistant-epilepsy/"
-    ]
-   ]
-  },
-  {
-   "n": 28,
-   "h": "The Evening House",
-   "a": "Batten disease, leukodystrophies, palliative care",
-   "l": [
-    [
-     "BDSRA Foundation",
-     "https://bdsrafoundation.org/patient-and-family-support/parenting-and-finding-emotional-support/"
-    ],
-    [
-     "United Leukodystrophy Foundation",
-     "https://ulf.org/"
-    ],
-    [
-     "Courageous Parents Network",
-     "https://courageousparentsnetwork.org/library/"
-    ]
-   ]
-  },
-  {
-   "n": 29,
-   "h": "The Red River House",
-   "a": "Stroke, sickle cell disease, moyamoya",
-   "l": [
-    [
-     "International Alliance for Pediatric Stroke",
-     "https://iapediatricstroke.org/family-resources/"
-    ],
-    [
-     "Sickle Cell Disease Association of America",
-     "https://www.sicklecelldisease.org/"
-    ],
-    [
-     "Child Neurology Foundation on moyamoya",
-     "https://childneurologyfoundation.org/disorder/moyamoya-disease"
-    ]
-   ]
-  },
-  {
-   "n": 30,
-   "h": "The Long Ramp House",
-   "a": "Cerebral palsy, talkers (AAC)",
-   "l": [
-    [
-     "CP Resource",
-     "https://cpresource.org/"
-    ],
-    [
-     "PrAACtical AAC",
-     "https://praacticalaac.org/stepping-into-aac-home/"
-    ]
-   ]
-  },
-  {
-   "n": 31,
-   "h": "The Maybe House",
-   "a": "HIE",
-   "l": [
-    [
-     "Hope for HIE",
-     "https://hopeforhie.org/newlydiagnosed/"
-    ]
-   ]
-  }
- ]
+"houses": [
+{
+"n": 1,
+"h": "The Strong House",
+"a": "Duchenne, limb-girdle muscular dystrophy, cerebral palsy, HIE, CVI",
+"l": []
+},
+{
+"n": 2,
+"h": "The Bell House",
+"a": "Spinal muscular atrophy (SMA)",
+"l": [
+[
+"Cure SMA",
+"https://www.curesma.org/infants-and-children/"
+]
+]
+},
+{
+"n": 3,
+"h": "The Slow Post House",
+"a": "Charcot-Marie-Tooth (CMT), Guillain-Barré",
+"l": [
+[
+"CMT Association",
+"https://www.cmtausa.org/"
+],
+[
+"GBS/CIDP Foundation",
+"https://www.gbs-cidp.org/"
+]
+]
+},
+{
+"n": 4,
+"h": "The Crossing House",
+"a": "Hemiplegia",
+"l": [
+[
+"CHASA",
+"https://chasa.org/we-can-help/"
+],
+[
+"International Alliance for Pediatric Stroke",
+"https://iapediatricstroke.org/family-resources/"
+]
+]
+},
+{
+"n": 5,
+"h": "The House of Faces",
+"a": "Moebius syndrome, myasthenia gravis, Bell’s palsy",
+"l": [
+[
+"Moebius Syndrome Foundation",
+"https://moebiussyndrome.org/what-is-moebius-syndrome/"
+],
+[
+"Myasthenia Gravis Foundation of America",
+"https://myasthenia.org/living-with-mg/find-support/for-parents/"
+]
+]
+},
+{
+"n": 6,
+"h": "The Swaying House",
+"a": "Ataxia, speech loss after brain surgery",
+"l": [
+[
+"National Ataxia Foundation",
+"https://www.ataxia.org/"
+],
+[
+"Together by St. Jude",
+"https://together.stjude.org/en-us/treatment-tests-procedures/symptoms-side-effects/posterior-fossa-syndrome.html"
+]
+]
+},
+{
+"n": 7,
+"h": "The Water House",
+"a": "Hydrocephalus",
+"l": [
+[
+"Hydrocephalus Association",
+"https://www.hydroassoc.org/parent-hydrocephalus-resources/"
+],
+[
+"Spina Bifida Association",
+"https://www.spinabifidaassociation.org/"
+]
+]
+},
+{
+"n": 8,
+"h": "The House of Lamps",
+"a": "Narcolepsy, sleep",
+"l": [
+[
+"Wake Up Narcolepsy",
+"https://www.wakeupnarcolepsy.org/blogs/pediatric-narcolepsy-expert-insight/"
+]
+]
+},
+{
+"n": 9,
+"h": "The Blinking House",
+"a": "Absence epilepsy, EEG",
+"l": [
+[
+"Epilepsy Foundation",
+"https://www.epilepsy.com/what-is-epilepsy/seizure-types/absence-seizures"
+],
+[
+"KidsHealth on EEG",
+"https://www.nemours.org/kidshealth/parents/articles/eeg.html"
+]
+]
+},
+{
+"n": 10,
+"h": "The Weather House",
+"a": "Migraine, headache",
+"l": [
+[
+"American Migraine Foundation",
+"https://americanmigrainefoundation.org/resource-library/pediatric-migraine-parents/"
+]
+]
+},
+{
+"n": 11,
+"h": "The Popcorn House",
+"a": "Tourette syndrome, tics",
+"l": [
+[
+"Tourette Association of America",
+"https://tourette.org/resources-for-families-and-community/"
+]
+]
+},
+{
+"n": 12,
+"h": "The Turning House",
+"a": "Dystonia",
+"l": [
+[
+"Dystonia Medical Research Foundation",
+"https://dystonia-foundation.org/living-dystonia/parents/"
+]
+]
+},
+{
+"n": 13,
+"h": "The Patchwork House",
+"a": "Focal epilepsy, epilepsy surgery",
+"l": [
+[
+"Pediatric Epilepsy Surgery Alliance",
+"https://epilepsysurgeryalliance.org/"
+]
+]
+},
+{
+"n": 14,
+"h": "The House of a Hundred Doors",
+"a": "ADHD",
+"l": [
+[
+"CHADD",
+"https://chadd.org/for-parents/overview/"
+]
+]
+},
+{
+"n": 15,
+"h": "The House of Small Things",
+"a": "Autism",
+"l": [
+[
+"Autistic Self Advocacy Network",
+"https://autisticadvocacy.org/resources/"
+]
+]
+},
+{
+"n": 16,
+"h": "The House of Wiggly Words",
+"a": "Dyslexia",
+"l": [
+[
+"International Dyslexia Association",
+"https://dyslexiaida.org/"
+]
+]
+},
+{
+"n": 17,
+"h": "The House in the Back",
+"a": "Cortical visual impairment (CVI)",
+"l": [
+[
+"Pediatric CVI Society",
+"https://pcvis.vision/families-and-caregivers/newly-diagnosed"
+]
+]
+},
+{
+"n": 18,
+"h": "The Long Afternoon House",
+"a": "Fragile X, Down syndrome, Rett syndrome",
+"l": [
+[
+"National Fragile X Foundation",
+"https://fragilex.org/living-with-fragile-x/newly-diagnosed/"
+],
+[
+"NDSS",
+"https://ndss.org/lifespan/understanding-a-diagnosis-of-down-syndrome"
+],
+[
+"International Rett Syndrome Foundation",
+"https://www.rettsyndrome.org/families/newly-diagnosed/"
+]
+]
+},
+{
+"n": 19,
+"h": "The House of Spots",
+"a": "Neurofibromatosis (NF1), tuberous sclerosis, Sturge-Weber, MRI",
+"l": [
+[
+"Children’s Tumor Foundation",
+"https://www.ctf.org/nf1/"
+],
+[
+"TSC Alliance",
+"https://www.tscalliance.org/navigating-tsc/beginning-your-journey/childhood-diagnosis/"
+],
+[
+"Sturge-Weber Foundation",
+"https://sturge-weber.org/"
+],
+[
+"KidsHealth on MRI",
+"https://www.nemours.org/kidshealth/parents/articles/getting-mri.html"
+]
+]
+},
+{
+"n": 20,
+"h": "The House of Little Fires",
+"a": "Mitochondrial disease, PKU",
+"l": [
+[
+"UMDF",
+"https://umdf.org/hub/"
+],
+[
+"National PKU Alliance",
+"https://www.npkua.org/"
+]
+]
+},
+{
+"n": 21,
+"h": "The Weavers’ House",
+"a": "MOG antibody disease, ADEM, multiple sclerosis",
+"l": [
+[
+"Siegel Rare Neuroimmune Association",
+"https://wearesrna.org/"
+],
+[
+"Child Neurology Foundation on MS",
+"https://childneurologyfoundation.org/disorder/multiple-sclerosis"
+]
+]
+},
+{
+"n": 22,
+"h": "The Soft Landing House",
+"a": "Concussion",
+"l": [
+[
+"CDC HEADS UP",
+"https://www.cdc.gov/heads-up/guidelines/returning-to-school.html"
+]
+]
+},
+{
+"n": 23,
+"h": "The House of Drawers",
+"a": "Memory, temporal lobe epilepsy, encephalitis",
+"l": [
+[
+"Encephalitis International",
+"https://www.encephalitis.info/library-of-resources/information-for-children/"
+],
+[
+"Pediatric Epilepsy Surgery Alliance",
+"https://epilepsysurgeryalliance.org/"
+]
+]
+},
+{
+"n": 24,
+"h": "The Upside-Down House",
+"a": "Anti-NMDA receptor encephalitis, Sydenham chorea",
+"l": [
+[
+"Encephalitis International",
+"https://www.encephalitis.info/"
+]
+]
+},
+{
+"n": 25,
+"h": "The Telephone House",
+"a": "Functional neurological disorder (FND)",
+"l": [
+[
+"FND Hope",
+"https://fndhope.org/"
+]
+]
+},
+{
+"n": 26,
+"h": "The Soft House",
+"a": "Severe epilepsy, Lennox-Gastaut syndrome",
+"l": [
+[
+"Seizure first aid",
+"https://www.epilepsy.com/parents-and-caregivers/talking-kids-about-epilepsy/first-aid"
+],
+[
+"LGS Foundation",
+"https://www.lgsfoundation.org/"
+],
+[
+"Danny Did Foundation",
+"https://www.dannydid.org/"
+]
+]
+},
+{
+"n": 27,
+"h": "The Hidden House",
+"a": "Seizures from the insula, SEEG",
+"l": [
+[
+"A family’s SEEG story",
+"https://epilepsysurgeryalliance.org/2025/02/27/seeg-surgery-drug-resistant-epilepsy/"
+]
+]
+},
+{
+"n": 28,
+"h": "The Evening House",
+"a": "Batten disease, leukodystrophies, palliative care",
+"l": [
+[
+"BDSRA Foundation",
+"https://bdsrafoundation.org/patient-and-family-support/parenting-and-finding-emotional-support/"
+],
+[
+"United Leukodystrophy Foundation",
+"https://ulf.org/"
+],
+[
+"Courageous Parents Network",
+"https://courageousparentsnetwork.org/library/"
+]
+]
+},
+{
+"n": 29,
+"h": "The Red River House",
+"a": "Stroke, sickle cell disease, moyamoya",
+"l": [
+[
+"International Alliance for Pediatric Stroke",
+"https://iapediatricstroke.org/family-resources/"
+],
+[
+"Sickle Cell Disease Association of America",
+"https://www.sicklecelldisease.org/"
+],
+[
+"Child Neurology Foundation on moyamoya",
+"https://childneurologyfoundation.org/disorder/moyamoya-disease"
+]
+]
+},
+{
+"n": 30,
+"h": "The Long Ramp House",
+"a": "Cerebral palsy, talkers (AAC)",
+"l": [
+[
+"CP Resource",
+"https://cpresource.org/"
+],
+[
+"PrAACtical AAC",
+"https://praacticalaac.org/stepping-into-aac-home/"
+]
+]
+},
+{
+"n": 31,
+"h": "The Maybe House",
+"a": "HIE",
+"l": [
+[
+"Hope for HIE",
+"https://hopeforhie.org/newlydiagnosed/"
+]
+]
+}
+],
+"books": [
+{
+"n": 1,
+"t": "Rio and the Strong House",
+"a": "Duchenne, limb-girdle muscular dystrophy, cerebral palsy, HIE, CVI",
+"cover": "Cover of Rio and the Strong House: Rio and Vagus swing on a rope past a house rigged like a ship",
+"real": "the conditions, the wheelchairs and the soccer are real",
+"img": "leon",
+"alt": "Leon spinning his power wheelchair while his friends laugh in a hammock",
+"checked": "December 29, 2026",
+"links": [
+{
+"g": "People to talk to",
+"items": [
+{
+"in": "Sibshops",
+"who": "For brothers and sisters",
+"l": [
+[
+"Find a Sibshop",
+"https://siblingsupport.org/sibshops/find-a-sibshop-near-you/"
+]
+],
+"d": "Groups where siblings meet other siblings. Some are in person and some are online."
+},
+{
+"in": "Hope for HIE",
+"who": "For parents",
+"l": [
+[
+"See the support groups",
+"https://hopeforhie.org/events"
+],
+[
+"Ask for a parent mentor",
+"https://hopeforhie.org/parents/get-connected/#peer_support_mentorship_newly_diagnosed_families"
+]
+],
+"d": "Monthly support groups on video, and one-to-one time with a trained parent mentor."
+},
+{
+"in": "PPMD Connect",
+"who": "For Duchenne and Becker families",
+"l": [
+[
+"Find a local group",
+"https://www.parentprojectmd.org/get-involved/connect/find-a-local-connect-group/"
+]
+],
+"d": "More than 30 local groups run by parents."
+},
+{
+"in": "Parent to Parent",
+"who": "For parents, any disability or health need",
+"l": [
+[
+"Find your state",
+"https://www.p2pusa.org/parents/"
+]
+],
+"d": "Matches you with another parent for one-to-one support."
+}
+]
+},
+{
+"g": "Books from the library",
+"items": [
+{
+"in": "Dan & DMD",
+"who": "Joseph Yasmeh, pictures by Libra Yasmeh",
+"l": [
+[
+"Find it at a library",
+"https://search.worldcat.org/search?q=Dan%20%26%20DMD%20Yasmeh"
+]
+],
+"d": "A cheerful boy with Duchenne tells you about his life and his feelings."
+},
+{
+"in": "My Friend Suhana",
+"who": "Shaila and Aanyah Abdullah",
+"l": [
+[
+"Find it at a library",
+"https://search.worldcat.org/search?q=My%20Friend%20Suhana%20Abdullah"
+]
+],
+"d": "Two seven-year-olds become friends. One of them has cerebral palsy."
+},
+{
+"in": "We Move Together",
+"who": "Kelly Fritsch and Anne McGuire, pictures by Eduardo Trejos",
+"l": [
+[
+"Find it at a library",
+"https://search.worldcat.org/search?q=We%20Move%20Together%20Fritsch%20McGuire"
+]
+],
+"d": "Kids with all kinds of bodies find clever ways around everyday obstacles."
+},
+{
+"in": "All the Way to the Top",
+"who": "Annette Bay Pimentel, pictures by Nabi H. Ali",
+"l": [
+[
+"Find it at a library",
+"https://search.worldcat.org/title/1129158964"
+]
+],
+"d": "The true story of Jennifer Keelan-Chaffins, who joined the Capitol Crawl for disability rights."
+}
+]
+},
+{
+"g": "Made by scientists, for kids",
+"items": [
+{
+"in": "The Pop and Color of Our Electrified Muscles",
+"who": "To read, from Frontiers for Young Minds",
+"l": [
+[
+"Read it free",
+"https://kids.frontiersin.org/articles/10.3389/frym.2022.742590"
+]
+],
+"d": "How scientists listen to muscles. Kids aged 8 to 13 checked it before it came out."
+},
+{
+"in": "The “Little Person” in the Brain",
+"who": "To read, from Frontiers for Young Minds",
+"l": [
+[
+"Read it free",
+"https://kids.frontiersin.org/articles/10.3389/frym.2022.750301"
+]
+],
+"d": "The map in your brain that helps you move. Kids checked this one, too."
+},
+{
+"in": "Science Trek: Muscles",
+"who": "To watch, 29 minutes",
+"l": [
+[
+"Watch on PBS",
+"https://www.pbs.org/video/science-trek-muscles"
+]
+],
+"d": "A doctor answers students’ questions about muscles, from Idaho Public Television."
+},
+{
+"in": "Neuroscience for Kids",
+"who": "To do",
+"l": [
+[
+"Try some",
+"https://faculty.washington.edu/chudler/neurok.html"
+]
+],
+"d": "Experiments and activities from Eric Chudler, a scientist at the University of Washington."
+},
+{
+"in": "3D Brain",
+"who": "To spin around",
+"l": [
+[
+"Open the brain",
+"https://www.brainfacts.org/3dbrain"
+]
+],
+"d": "A brain you can turn and take apart, from the Society for Neuroscience."
+}
+]
+},
+{
+"g": "Muscles",
+"items": [
+{
+"in": "Duchenne muscular dystrophy",
+"who": "Dustin and Omar",
+"l": [
+[
+"Parent Project Muscular Dystrophy",
+"https://www.parentprojectmd.org/care/for-families/for-newly-diagnosed/things-to-do-now/"
+]
+],
+"d": "First steps after a diagnosis, care centers and school support."
+},
+{
+"in": "Limb-girdle muscular dystrophy",
+"who": "Freya",
+"l": [
+[
+"Muscular Dystrophy Association",
+"https://www.mda.org/disease/limb-girdle-muscular-dystrophy"
+]
+],
+"d": "Symptoms, causes, types and research."
+},
+{
+"in": "Muscle camp",
+"who": "Dustin and Freya",
+"l": [
+[
+"MDA Summer Camp",
+"https://www.mda.org/summer-camp"
+]
+],
+"d": "Free camp for ages 8 to 17 with a neuromuscular condition."
+}
+]
+},
+{
+"g": "Kofi’s brain and body",
+"items": [
+{
+"in": "HIE, when a baby’s brain runs low on oxygen",
+"who": "Kofi",
+"l": [
+[
+"Hope for HIE",
+"https://hopeforhie.org/newlydiagnosed/"
+]
+],
+"d": "Peer mentors, monthly support groups and local help."
+},
+{
+"in": "Cerebral palsy",
+"who": "Kofi",
+"l": [
+[
+"CP Resource",
+"https://cpresource.org/"
+],
+[
+"Cerebral Palsy Foundation",
+"https://www.cerebralpalsyfoundation.org/"
+]
+],
+"d": "Therapy, mobility equipment, braces and accessible design."
+},
+{
+"in": "CVI, when eyes work but the brain needs more time to see",
+"who": "Kofi",
+"l": [
+[
+"Pediatric Cortical Visual Impairment Society",
+"https://pcvis.vision/families-and-caregivers/newly-diagnosed"
+],
+[
+"HealthyChildren.org",
+"https://www.healthychildren.org/English/health-issues/conditions/eyes/Pages/cerebral-cortical-visual-impairment-what-parents-need-to-know.aspx"
+]
+],
+"d": "A step-by-step guide for parents, and an overview of signs and services."
+}
+]
+},
+{
+"g": "Things in the pictures",
+"items": [
+{
+"in": "Wheelchair soccer",
+"who": "Leon",
+"l": [
+[
+"United States Power Soccer Association",
+"https://www.powersoccerusa.org/discover/find-a-team"
+]
+],
+"d": "Teams listed by state."
+},
+{
+"in": "Blood tests and numbing cream",
+"who": "Dustin",
+"l": [
+[
+"UCSF Benioff Children’s Hospitals",
+"https://www.ucsfhealth.org/childrens/health-articles/comfort-promise-tools-young-kids"
+]
+],
+"d": "When to put the cream on, comfortable holds and distraction."
+},
+{
+"in": "Feeding tube and pump",
+"who": "Kofi",
+"l": [
+[
+"Nemours KidsHealth",
+"https://www.nemours.org/kidshealth/parents/articles/g-tube.html"
+]
+],
+"d": "What a G-tube is, how it’s placed, daily care and when to call."
+},
+{
+"in": "Leg braces",
+"who": "Kofi",
+"l": [
+[
+"UCLA Health",
+"https://www.uclahealth.org/medical-services/orthopedics-and-sports-medicine/cerebral-palsy/treatments/therapy-and-equipment"
+]
+],
+"d": "How ankle-foot braces help."
+},
+{
+"in": "Therapy in warm water",
+"who": "Betty, Kofi and the turtle pool",
+"l": [
+[
+"Cincinnati Children’s",
+"https://cincinnatichildrens.org/service/o/ot-pt/aquatic-therapy"
+]
+],
+"d": "How therapy in water works."
+},
+{
+"in": "Trying or borrowing equipment",
+"who": "Everybody",
+"l": [
+[
+"AT3 Center",
+"https://at3center.net/state-at-programs/"
+]
+],
+"d": "Every state’s assistive technology program."
+}
+]
+},
+{
+"g": "Families",
+"items": [
+{
+"in": "Brothers and sisters",
+"who": "Rio",
+"l": [
+[
+"Find a Sibshop",
+"https://siblingsupport.org/sibshops/find-a-sibshop-near-you/"
+],
+[
+"Super Sibs",
+"https://hopeforhie.org/supersibs/"
+]
+],
+"d": "Events and activities made for siblings."
+},
+{
+"in": "Any condition at all",
+"who": "Not sure where to start?",
+"l": [
+[
+"Child Neurology Foundation",
+"https://www.childneurologyfoundation.org/disorder-directory/"
+]
+],
+"d": "A directory of conditions, plus free peer support."
+}
+]
+}
+],
+"trials": [
+[
+"Duchenne muscular dystrophy",
+"Duchenne Muscular Dystrophy",
+29
+],
+[
+"Limb-girdle muscular dystrophy",
+"Limb-girdle Muscular Dystrophy",
+5
+],
+[
+"Cerebral palsy",
+"Cerebral Palsy",
+110
+],
+[
+"HIE",
+"Hypoxic-Ischemic Encephalopathy",
+24
+]
+],
+"news": [
+[
+"December 29, 2026",
+"First list of links put together. Clinical trial searches added. Hay added: support groups, library books, and things made by scientists for kids."
+]
+]
+}
+]
 }

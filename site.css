@@ -160,3 +160,4 @@ figure{margin:0;min-height:0;position:relative}
 /* a page with no painting, like Hay at the end of the book */
 .solo .spread{grid-template-columns:minmax(0,1fr)}.solo figure{display:none}.solo #words{width:100%;max-width:46em;margin:0 auto}
 #about .split>img{object-position:50% 0}#words .fin+p{margin-top:28px}
+.next{padding-top:0}
