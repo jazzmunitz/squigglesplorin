@@ -71,7 +71,7 @@ const loadBook=()=>asked||(asked=fetch('data/book-1.json').then(r=>r.json()).the
 }).catch(e=>{asked=null;throw e}));
 const titlePage=()=>{
   const k=+keep.get('book-1-page');
-  return `<p class="series">The Island in the Sea, Book 1</p><h1>Rio and the Strong House</h1><p class="by">By <span class="stu">(student)</span> Dr. Jazz</p><p class="fin"><a class="btn" href="#book-1-page-1">Start reading</a>${k>1&&k<=B.length?`<a class="btn" href="#book-1-page-${k}">Keep going from page ${k}</a>`:''}</p>`;
+  return `<p class="series">The Island in the Sea, Book 1</p><h1>Rio and the Strong House</h1><p class="by">By <span class="stu">(student)</span> dr. jazz</p><p class="fin"><a class="btn" href="#book-1-page-1">Start reading</a>${k>1&&k<=B.length?`<a class="btn" href="#book-1-page-${k}">Keep going from page ${k}</a>`:''}</p>`;
 };
 const calm=matchMedia('(prefers-reduced-motion:reduce)');
 const show=async(n,way)=>{
